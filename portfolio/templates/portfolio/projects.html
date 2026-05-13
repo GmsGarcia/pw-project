@@ -1,0 +1,19 @@
+{% extends 'portfolio/layout.html' %}
+
+{% block content %}
+
+{% load renderer %}
+{% for project in projects %}
+<pre class="project {{ project.code }}">
+{% render_header project %}
+{% render_splash project %}
++----------------------------------------------------------------+
+|                                                                |
+{% render_description project %}
+|                                                                |
++----------------------------------------------------------------+
+
+</pre>
+
+{% endfor %}
+{% endblock %}

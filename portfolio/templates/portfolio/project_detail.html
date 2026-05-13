@@ -1,0 +1,23 @@
+{% extends 'portfolio/layout.html' %}
+
+{% block content %}
+
+{% load renderer %}
+
+<pre class="project {{ project.code }}">
+{% render_header project %}
+{% render_splash project %}
+|                                                                |
+{% render_tech_stack project %}
+|                                                                |
+|  <a href="{{ project.repository }}">[Repository]</a>                                                  |
+|                                                                |
++----------------------------------------------------------------+
+
+{% render_section "001" "Introduction" project.introduction %}
+{% render_section "002" "Overview" project.overview %}
+{% render_section "003" "Architecture" project.architecture %}
+
+</pre>
+
+{% endblock %}

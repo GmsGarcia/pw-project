@@ -81,9 +81,22 @@ WSGI_APPLICATION = 'website.wsgi.application'
 # Database
 # https://docs.djangoproject.com/en/6.0/ref/settings/#databases
 
-DATABASES = {
-    'default': env.db("DATABASE_URL")
-}
+RUNNING_COLLECTSTATIC = 'collectstatic' in sys.argv
+
+# Configuração da base de dados
+if RUNNING_COLLECTSTATIC:
+    # Durante collectstatic, usar base de dados dummy (não precisa da real)
+    DATABASES = {
+        'default': {
+            'ENGINE': 'django.db.backends.sqlite3',
+            'NAME': ':memory:',
+        }
+    }
+else:
+    # Em runtime (deploy), usar a DATABASE_URL dos secrets
+    DATABASES = {
+        'default': env.db("DATABASE_URL")
+    }
 
 # Password validation
 # https://docs.djangoproject.com/en/6.0/ref/settings/#auth-password-validators

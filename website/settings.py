@@ -25,13 +25,21 @@ environ.Env.read_env(os.path.join(BASE_DIR, ".env"))
 # Quick-start development settings - unsuitable for production
 # See https://docs.djangoproject.com/en/6.0/howto/deployment/checklist/
 
+# Detectar se está a executar collectstatic (durante Docker build)
+RUNNING_COLLECTSTATIC = 'collectstatic' in sys.argv
+
 # SECURITY WARNING: keep the secret key used in production secret!
-SECRET_KEY = 'django-insecure-%x&xwig9(0j5_u#d^n2&_4nq2r%tbjx6#q3=p0+y)msh0%fgam'
+SECRET_KEY = env('SECRET_KEY', default='django-insecure-%x&xwig9(0j5_u#d^n2&_4nq2r%tbjx6#q3=p0+y)msh0%fgam')
 
 # SECURITY WARNING: don't run with debug turned on in production!
-DEBUG = False
+DEBUG = env.bool('DEBUG', default=False)
 
-ALLOWED_HOSTS = [ "pw.gmsgarcia.me", "localhost" ]
+ALLOWED_HOSTS = [
+    "pw.gmsgarcia.me",
+    "localhost",
+    "127.0.0.1",
+    ".pw.deisi.ulusofona.pt",  # Permite todos os subdomínios do servidor DEISI
+]
 
 
 # Application definition
@@ -82,8 +90,6 @@ WSGI_APPLICATION = 'website.wsgi.application'
 # Database
 # https://docs.djangoproject.com/en/6.0/ref/settings/#databases
 
-RUNNING_COLLECTSTATIC = 'collectstatic' in sys.argv
-
 # Configuração da base de dados
 if RUNNING_COLLECTSTATIC:
     # Durante collectstatic, usar base de dados dummy (não precisa da real)
@@ -96,7 +102,7 @@ if RUNNING_COLLECTSTATIC:
 else:
     # Em runtime (deploy), usar a DATABASE_URL dos secrets
     DATABASES = {
-        'default': env.db("DATABASE_URL")
+        'default': env.db("DATABASE_URL", default="sqlite:///db.sqlite3")
     }
 
 # Password validation
@@ -117,11 +123,21 @@ AUTH_PASSWORD_VALIDATORS = [
     },
 ]
 
-CLOUDINARY_STORAGE = {
-    'CLOUD_NAME': env('CLOUDINARY_CLOUD_NAME'),
-    'API_KEY': env('CLOUDINARY_API_KEY'),
-    'API_SECRET': env('CLOUDINARY_API_SECRET'),
-}
+# Cloudinary configuration
+if RUNNING_COLLECTSTATIC:
+    # Durante collectstatic, usar valores dummy
+    CLOUDINARY_STORAGE = {
+        'CLOUD_NAME': 'dummy',
+        'API_KEY': 'dummy',
+        'API_SECRET': 'dummy',
+    }
+else:
+    # Em runtime, usar valores reais dos secrets
+    CLOUDINARY_STORAGE = {
+        'CLOUD_NAME': env('CLOUDINARY_CLOUD_NAME', default='dummy'),
+        'API_KEY': env('CLOUDINARY_API_KEY', default='dummy'),
+        'API_SECRET': env('CLOUDINARY_API_SECRET', default='dummy'),
+    }
 
 STORAGES = {
     "default": {
@@ -154,3 +170,7 @@ STATICFILES_DIRS = [
 
 MEDIA_URL = '/media/'
 MEDIA_ROOT = os.path.join(BASE_DIR, 'mediafiles')
+
+# Default primary key field type
+# https://docs.djangoproject.com/en/6.0/ref/settings/#default-auto-field
+DEFAULT_AUTO_FIELD = 'django.db.models.BigAutoField'

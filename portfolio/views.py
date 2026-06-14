@@ -31,8 +31,8 @@ def projeto_detail_view(request, code):
 def socials_view(request):
     return render(request, 'portfolio/socials.html')
 
-def external_api_view(request):
-    return render(request, 'portfolio/external_api.html')
+def making_of_view(request):
+    return render(request, 'portfolio/making-of.html')
 
 
 

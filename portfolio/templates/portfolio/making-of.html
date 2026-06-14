@@ -1,0 +1,33 @@
+{% extends 'portfolio/layout.html' %}
+
+{% block content %}
+
+<pre class="misc">
+  <span class="cyan">making of - integração com api externa</span> 
+  O objetivo desta funcionalidade era consumir uma api REST
+  desenvolvida pelo meu colega (Maximo Nunes), realizando todas as
+  operações CRUD  (listar, ver, criar, atualizar e apagar)
+  diretamente a partir do meu projeto Django.
+
+  a maior dificuldade inicial foi a conexão com o servidor
+  do colega. como o domínio usa https com certificado não
+  validado pela universidade, o requests retornava o erro:
+  sslcertverificationerror.
+
+  <span class="cyan">making of - desenvolvimento da minha API</span> 
+  Esta API foi desenvolvida como parte do projeto de portfolio
+  com o objetivo de gerir informação sobre Jogos,
+  Estúdios de Desenvolvimento (Desenvolvedoras)
+  e Distribuidoras. Utilizei Django Ninja, uma framework moderna
+  e leve para criar APIs com alta performance e documentação
+  automática (Swagger/OpenAPI).
+
+  Objetivos Principais:
+  - CRUD completo para Jogos, Desenvolvedoras e Distribuidoras
+  - Relacionamentos entre modelos
+  - Autenticação via API Key (X-API-Key)
+  - Documentação interativa com Swagger
+  - Suporte a filtros, paginação e ordenação
+
+</pre>
+{% endblock %}

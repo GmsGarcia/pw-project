@@ -21,6 +21,7 @@ main {
   flex-direction: column;
   justify-content: center;
   align-items: center;
+  font-family: "Consolas";
 }
 
 body {
@@ -33,14 +34,9 @@ body {
 
   background-image:
     /* bottom fade to black */
-    linear-gradient(to bottom,
-      rgba(0, 0, 0, 0) -40%,
-      rgba(0, 0, 0, 1) 80%),
-
+    linear-gradient(to bottom, rgba(0, 0, 0, 0) -40%, rgba(0, 0, 0, 1) 80%),
     linear-gradient(rgba(0, 0, 0, 0.9), rgba(0, 0, 0, 0.9)),
-
-    /* image */
-    url("../images/background.gif");
+    /* image */ url("../images/background.gif");
 
   background-repeat: no-repeat;
 
@@ -73,7 +69,7 @@ pre {
   height: fit-content;
   justify-content: center;
   align-items: center;
-  gap: 10px
+  gap: 10px;
 }
 
 .badge {
@@ -138,7 +134,7 @@ img {
 
 @media screen and (min-width: 400px) {
   .badge {
-    padding-bottom: 20px
+    padding-bottom: 20px;
   }
 }
 
@@ -188,4 +184,111 @@ a {
 
 .brown {
   color: #9e644a;
+}
+
+/* TASCA styles */
+.container {
+  max-width: 1100px;
+  padding: 20px;
+  border: 3px dashed #ffffff;
+  margin-top: 20px;
+  margin-bottom: 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  justify-content: center;
+  align-items: center;
+}
+
+form {
+  width: 100%;
+}
+
+.row {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  gap: 20px;
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+/* Cards */
+.card {
+  border: 1px solid #ffffff;
+  margin-bottom: 20px;
+  padding: 5px;
+}
+
+.card-header {
+  font-weight: bold;
+  padding-bot: 5px;
+}
+
+/* Formulários */
+.form-control {
+  margin: 3px;
+  padding: 3px;
+  background: black;
+  border: 1px solid #ffffff;
+  color: #fff;
+}
+
+.form-control:focus {
+  border-color: #54ffff;
+}
+
+/* Tabela */
+.table {
+}
+
+.table thead th {
+  border-bottom: 2px solid #fff;
+}
+
+.table-striped tbody tr:nth-of-type(odd) {
+  background-color: rgba(0, 0, 0, 0.3);
+}
+
+.table td,
+.table th {
+  vertical-align: middle;
+  padding: 12px 10px;
+}
+
+/* Botões */
+.btn {
+  font-weight: bold;
+}
+
+.btn-link {
+  font-size: 24px;
+  font-weight: bolder;
+}
+
+.btn-primary {
+  background-color: #fff;
+  border-color: #000;
+  color: #000;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.btn-danger {
+  background-color: #ff5555;
+  border-color: #ff5555;
+  color: #000;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.btn-primary:hover {
+  background-color: #cdcdcd;
 }

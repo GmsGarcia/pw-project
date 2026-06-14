@@ -21,6 +21,7 @@ main {
   flex-direction: column;
   justify-content: center;
   align-items: center;
+  font-family: "Consolas";
 }
 
 body {
@@ -33,14 +34,9 @@ body {
 
   background-image:
     /* bottom fade to black */
-    linear-gradient(to bottom,
-      rgba(0, 0, 0, 0) -40%,
-      rgba(0, 0, 0, 1) 80%),
-
+    linear-gradient(to bottom, rgba(0, 0, 0, 0) -40%, rgba(0, 0, 0, 1) 80%),
     linear-gradient(rgba(0, 0, 0, 0.9), rgba(0, 0, 0, 0.9)),
-
-    /* image */
-    url("../images/background.gif");
+    /* image */ url("../images/background.gif");
 
   background-repeat: no-repeat;
 
@@ -73,7 +69,7 @@ pre {
   height: fit-content;
   justify-content: center;
   align-items: center;
-  gap: 10px
+  gap: 10px;
 }
 
 .badge {
@@ -138,7 +134,7 @@ img {
 
 @media screen and (min-width: 400px) {
   .badge {
-    padding-bottom: 20px
+    padding-bottom: 20px;
   }
 }
 
@@ -188,4 +184,126 @@ a {
 
 .brown {
   color: #9e644a;
+}
+
+/* TASCA styles */
+.container {
+  max-width: 1100px;
+  padding: 20px;
+  background-color: rgba(0, 0, 0, 0.75);
+  border-radius: 8px;
+  border: 1px solid #ffffffaa;
+  margin-top: 20px;
+  margin-bottom: 30px;
+}
+
+h2 {
+  color: #54ffff;
+  text-align: center;
+  margin-bottom: 20px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+/* Cards */
+.card {
+  background-color: rgba(15, 15, 25, 0.95) !important;
+  border: 1px solid #5454ff;
+  border-radius: 6px;
+  margin-bottom: 20px;
+}
+
+.card-header {
+  background-color: rgba(84, 84, 255, 0.15) !important;
+  color: #54ffff;
+  font-weight: bold;
+  border-bottom: 1px solid #5454ff;
+}
+
+/* Formulários */
+.form-control {
+  background-color: #1a1a2e !important;
+  border: 1px solid #5454ff;
+  color: #fff;
+}
+
+.form-control:focus {
+  background-color: #16213e;
+  border-color: #54ffff;
+  box-shadow: 0 0 0 0.2rem rgba(84, 255, 255, 0.25);
+}
+
+/* Tabela */
+.table {
+  background-color: rgba(15, 15, 25, 0.9);
+  color: #e0e0e0;
+}
+
+.table thead th {
+  background-color: rgba(84, 84, 255, 0.2);
+  color: #54ffff;
+  border-bottom: 2px solid #5454ff;
+}
+
+.table-striped tbody tr:nth-of-type(odd) {
+  background-color: rgba(0, 0, 0, 0.3);
+}
+
+.table td,
+.table th {
+  vertical-align: middle;
+  padding: 12px 10px;
+}
+
+/* Botões */
+.btn {
+  font-weight: bold;
+  transition: all 0.2s;
+}
+
+.btn-primary {
+  background-color: #5454ff;
+  border-color: #5454ff;
+}
+
+.btn-success {
+  background-color: #54ff54;
+  border-color: #54ff54;
+  color: #000;
+}
+
+.btn-warning {
+  background-color: #ffaa00;
+  border-color: #ffaa00;
+  color: #000;
+}
+
+.btn-info {
+  background-color: #54ffff;
+  border-color: #54ffff;
+  color: #000;
+}
+
+.btn-danger {
+  background-color: #ff5555;
+  border-color: #ff5555;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+  filter: brightness(1.1);
+}
+
+/* Alertas */
+.alert {
+  border-radius: 6px;
+  border-left: 4px solid;
+}
+
+.alert-success {
+  border-color: #54ff54;
+}
+
+.alert-danger {
+  border-color: #ff5555;
 }

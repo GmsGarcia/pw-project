@@ -32,7 +32,8 @@ RUNNING_COLLECTSTATIC = 'collectstatic' in sys.argv
 SECRET_KEY = env('SECRET_KEY', default='django-insecure-%x&xwig9(0j5_u#d^n2&_4nq2r%tbjx6#q3=p0+y)msh0%fgam')
 
 # SECURITY WARNING: don't run with debug turned on in production!
-DEBUG = env.bool('DEBUG', default=False)
+#DEBUG = env.bool('DEBUG', default=False)
+DEBUG=True
 
 ALLOWED_HOSTS = [
     "pw.gmsgarcia.me",

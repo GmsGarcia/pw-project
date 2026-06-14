@@ -1,0 +1,52 @@
+{% extends 'portfolio/layout.html' %}
+{% block content %}
+
+<pre class="misc">
++- <span class="cyan">editar tasca</span> #{{ tasca_id }} ----------------------------------------+
+|                                                                |</pre>
+
+{% if messages %}
+<pre class="misc">{% for msg in messages %}+- <span class="{% if msg.tags == 'error' %}red{% else %}cyan{% endif %}">{{ msg.tags }}</span> -----------------------------------------------------------+
+| {{ msg|ljust:62 }} |
+{% endfor %}+----------------------------------------------------------------+
+</pre>
+{% endif %}
+
+{% if error %}
+<pre class="misc">|  <span class="red">erro: {{ error|truncatechars:57 }}</span>
++----------------------------------------------------------------+
+</pre>
+{% else %}
+<form method="post" action="{% url 'tasca_edit' tasca_id %}">
+  {% csrf_token %}
+<pre class="misc">|  nome*:     <input type="text" name="nome" required maxlength="100"
+               value="{{ tasca.nome }}"
+               style="background:transparent;border:none;border-bottom:1px solid currentColor;
+                      color:inherit;font:inherit;width:48ch;outline:none;" />   |
+|  morada*:   <input type="text" name="morada" required maxlength="200"
+               value="{{ tasca.morada }}"
+               style="background:transparent;border:none;border-bottom:1px solid currentColor;
+                      color:inherit;font:inherit;width:48ch;outline:none;" />   |
+|  cidade*:   <input type="text" name="cidade" required maxlength="100"
+               value="{{ tasca.cidade }}"
+               style="background:transparent;border:none;border-bottom:1px solid currentColor;
+                      color:inherit;font:inherit;width:48ch;outline:none;" />   |
+|  telefone:  <input type="text" name="telefone" maxlength="20"
+               value="{{ tasca.telefone|default:'' }}"
+               style="background:transparent;border:none;border-bottom:1px solid currentColor;
+                      color:inherit;font:inherit;width:48ch;outline:none;" />   |
+|                                                                |
+|  <button type="submit" style="background:transparent;border:1px solid currentColor;
+                                color:inherit;font:inherit;cursor:pointer;padding:0 2ch;">[guardar altera‡äes]</button>                            |
++----------------------------------------------------------------+
+</pre>
+</form>
+{% endif %}
+
+<pre class="misc">
++- <span class="cyan">a‡äes</span> --------------------------------------------------------+
+|   <a href="{% url 'tasca_detail' tasca_id %}">[ voltar ao detalhe]</a>   <a href="{% url 'tascas_list' %}">[ voltar … lista]</a>          |
++----------------------------------------------------------------+
+</pre>
+
+{% endblock %}

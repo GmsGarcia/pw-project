@@ -1,0 +1,89 @@
+{% extends 'portfolio/layout.html' %}
+{% block content %}
+
+<pre class="misc">
+  +- <span class="cyan">tascas</span> -------------------------------------------------------+
+  | <a href="{{ api_docs }}">[documentacao swagger]</a> |
+  +----------------------------------------------------------------+
+</pre>
+
+{% if messages %}
+{% for msg in messages %}
+<pre class="misc">
+  +- <span class="{% if msg.tags == 'error' %}red{% else %}cyan{% endif %}">{{ msg.tags }}</span>
+  -----------------------------------------------------------+
+  | {{ msg|ljust:62 }} |
+  +----------------------------------------------------------------+
+</pre>
+{% endfor %}
+{% endif %}
+
+{% if error %}
+<pre class="misc">
+  +- <span class="red">erro</span> --------------------------------------------------------+
+  | {{ error|truncatechars:62|ljust:62 }} |
+  +----------------------------------------------------------------+
+</pre>
+{% endif %}
+
+<pre class="misc">
+  +- <span class="cyan">filtrar</span> -----------------------------------------------------+
+  | |</pre>
+<form method="get" action="{% url 'tascas_list' %}">
+  <pre class="misc">| nome: <input type="text" name="nome" value="{{ nome_filter }}" placeholder="pesquisar por nome..."
+      style="background:transparent;border:none;border-bottom:1px solid currentColor;
+               color:inherit;font:inherit;width:42ch;outline:none;" /> |
+    | por pagina: <select name="page_size"
+      style="background:transparent;color:inherit;font:inherit;border:1px solid currentColor;">
+      {% for n in page_size_options %}<option value="{{ n }}" {% if page_size==n %}selected{% endif %}>{{ n }}</option>
+      {% endfor %}</select> <button type="submit"
+      style="background:transparent;border:1px solid currentColor;color:inherit;font:inherit;cursor:pointer;padding:0 1ch;">[filtrar]</button>{%
+    if nome_filter %} <a href="{% url 'tascas_list' %}">[limpar]</a>{% endif %} |
+    +----------------------------------------------------------------+
+  </pre>
+</form>
+
+<pre class="misc">
+  +- <span class="cyan">lista</span> - {{ count }} tasca{{ count|pluralize:",s" }}
+  ------------------------------------------+
+  | # nome cidade telefone |
+  +----------------------------------------------------------------+
+  {% if tascas %}{% for t in tascas %}| <a href="{% url 'tasca_detail' t.id %}">{{ forloop.counter|stringformat:"02d" }}
+    {{ t.nome|truncatechars:21|ljust:21 }}{{ t.cidade|truncatechars:16|ljust:16 }} {{ t.telefone|default:"-"|ljust:16
+    }}</a> [<a href="{% url 'tasca_edit' t.id %}">editar</a>] |
+  {% endfor %}{% else %}| (sem resultados) |
+  {% endif %}+----------------------------------------------------------------+
+</pre>
+
+{% if count > page_size %}
+<pre class="misc">
+  +- <span class="cyan">paginas</span> - pagina {{ page }} ------------------------------------------+
+  | {% if page > 1 %}<a href="?page={{ page|add:" -1" }}&page_size={{ page_size }}{% if nome_filter %}&nome={{
+    nome_filter }}{% endif %}">[anterior]</a>{% else %}[anterior]{% endif %} {% if tascas|length == page_size %}<a
+    href="?page={{ page|add:" 1" }}&page_size={{ page_size }}{% if nome_filter %}&nome={{ nome_filter }}{% endif
+    %}">[seguinte]</a>{% else %}[seguinte]{% endif %} |
+  +----------------------------------------------------------------+
+</pre>
+{% endif %}
+
+<pre class="misc">
+  +- <span class="cyan">nova tasca</span> --------------------------------------------------+
+  | |</pre>
+<form method="post" action="{% url 'tascas_list' %}">
+  {% csrf_token %}
+  <pre class="misc">| nome*: <input type="text" name="nome" required maxlength="100" style="background:transparent;border:none;border-bottom:1px solid currentColor;
+                      color:inherit;font:inherit;width:48ch;outline:none;" /> |
+    | morada*: <input type="text" name="morada" required maxlength="200" style="background:transparent;border:none;border-bottom:1px solid currentColor;
+                      color:inherit;font:inherit;width:48ch;outline:none;" /> |
+    | cidade*: <input type="text" name="cidade" required maxlength="100" style="background:transparent;border:none;border-bottom:1px solid currentColor;
+                      color:inherit;font:inherit;width:48ch;outline:none;" /> |
+    | telefone: <input type="text" name="telefone" maxlength="20" style="background:transparent;border:none;border-bottom:1px solid currentColor;
+                      color:inherit;font:inherit;width:48ch;outline:none;" /> |
+    | |
+    | <button type="submit" style="background:transparent;border:1px solid currentColor;
+               color:inherit;font:inherit;cursor:pointer;padding:0 2ch;">[criar tasca]</button> |
+    +----------------------------------------------------------------+
+  </pre>
+</form>
+
+{% endblock %}

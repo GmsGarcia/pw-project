@@ -1,0 +1,44 @@
+{% extends 'portfolio/layout.html' %}
+{% block content %}
+
+<pre class="misc">
++- <span class="cyan">tasca</span> --------------------------------------------------------+
+|                                                                |
+{% if error %}|  <span class="red">erro: {{ error|truncatechars:57|ljust:57 }}</span>   |
+{% elif tasca %}|  id:        {{ tasca.id|stringformat:"s"|ljust:52 }}|
+|  nome:      {{ tasca.nome|ljust:52 }}|
+|  morada:    {{ tasca.morada|truncatechars:52|ljust:52 }}|
+|  cidade:    {{ tasca.cidade|ljust:52 }}|
+|  telefone:  {{ tasca.telefone|default:"-"|ljust:52 }}|
+{% else %}|  (n∆o encontrada)                                              |
+{% endif %}|                                                                |
++----------------------------------------------------------------+
+</pre>
+
+{% if tasca %}
+<pre class="misc">
++- <span class="cyan">aá‰es</span> --------------------------------------------------------+
+|                                                                |
+|   <a href="{% url 'tascas_list' %}">[ voltar Ö lista]</a>                                          |
+|                                                                |
+|   <a href="{% url 'tasca_edit' tasca.id %}">[? editar esta tasca]</a>                                    |
+|                                                                |
+|   <form method="post" action="{% url 'tasca_delete' tasca.id %}" style="display:inline;">
+      {% csrf_token %}
+      <button type="submit"
+              onclick="return confirm('Apagar \'{{ tasca.nome }}\'? Esta aá∆o Ç irrevers°vel.')"
+              style="background:transparent;border:none;color:inherit;font:inherit;
+                     cursor:pointer;padding:0;">[? apagar esta tasca]</button>
+    </form>                                    |
+|                                                                |
++----------------------------------------------------------------+
+</pre>
+{% else %}
+<pre class="misc">
++----------------------------------------------------------------+
+|   <a href="{% url 'tascas_list' %}">[ voltar Ö lista]</a>                                          |
++----------------------------------------------------------------+
+</pre>
+{% endif %}
+
+{% endblock %}

@@ -15,7 +15,7 @@ api = NinjaAPI(
     version="1.0.0"
 )
 
-class AuthAPIKey(APIKeyHeader):
+class ApiKeyAuth(APIKeyHeader):
     # O nome do cabe‡alho HTTP onde a chave ser  enviada
     param_name = "X-API-Key"
 

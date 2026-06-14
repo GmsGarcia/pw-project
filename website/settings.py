@@ -39,6 +39,7 @@ ALLOWED_HOSTS = [
     "localhost",
     "127.0.0.1",
     ".pw.deisi.ulusofona.pt",  # Permite todos os subdomínios do servidor DEISI
+    "guilhermegarcia-22409129.pw.deisi.ulusofona.pt"
 ]
 
 

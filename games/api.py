@@ -1,6 +1,7 @@
 from ninja import NinjaAPI
 from ninja.pagination import paginate, PageNumberPagination
-from .models import Game, Developer, Publisher, Engine, Platform, AgeRating, Category, Region
+from ninja.security import APIKeyHeader
+from .models import Game, Developer, Publisher, Engine, Platform, AgeRating, Category, Region, APIKey
 from .schemas import GameIn, GameOut, DeveloperIn, DeveloperOut, PublisherIn, PublisherOut, EngineIn, EngineOut, PlatformDetail, AgeRatingDetail, CategoryDetail, RegionDetail, ErrorSchema
 from typing import List
 from django.shortcuts import get_object_or_404
@@ -13,6 +14,21 @@ api = NinjaAPI(
     operaÃ§Ãµes completas sobre os dados""",
     version="1.0.0"
 )
+
+class AuthAPIKey(APIKeyHeader):
+    # O nome do cabe‡alho HTTP onde a chave ser  enviada
+    param_name = "X-API-Key"
+
+    def authenticate(self, request, key):
+        try:
+            # Procura a chave na base de dados
+            api_key = APIKey.objects.get(key=key)
+            # Usa o m‚todo que cri mos no modelo para validar estado e data
+            if api_key.is_valid():
+                return api_key.name
+        except APIKey.DoesNotExist:
+            pass
+        return None  # Se retornar None, o Ninja devolve erro 401 Unauthorized
 
 #
 # games
@@ -85,7 +101,8 @@ def get_game_by_id(request, game_id: int):
     "games/",
     response={201:GameOut, 400:ErrorSchema},
     tags=["Games"],
-    description="Post game"
+    description="Post game",
+    auth=ApiKeyAuth()
 )
 def post_game(request, data: GameIn):
     game = Game.objects.create(
@@ -107,7 +124,8 @@ def post_game(request, data: GameIn):
     "games/{game_id}/",
     response={200:GameOut, 400:ErrorSchema, 404:ErrorSchema},
     tags=["Games"],
-    description="Put game"
+    description="Put game",
+    auth=ApiKeyAuth()
 )
 def put_game_by_id(request, game_id: int, data: GameIn):
     game = get_object_or_404(Game, id=game_id)
@@ -133,7 +151,8 @@ def put_game_by_id(request, game_id: int, data: GameIn):
     "games/{game_id}/",
     response={204:None, 404:ErrorSchema},
     tags=["Games"],
-    description="Delete game"
+    description="Delete game",
+    auth=ApiKeyAuth()
 )
 def delete_game_by_id(request, game_id: int):
     game = get_object_or_404(Game, id=game_id)
@@ -182,7 +201,8 @@ def get_developer_by_id(request, developer_id: int):
     "developers/",
     response={201:DeveloperOut, 400:ErrorSchema},
     tags=["Developers"],
-    description="Post developer"
+    description="Post developer",
+    auth=ApiKeyAuth()
 )
 def post_developer(request, data: DeveloperIn):
     dev = Developer.objects.create(
@@ -195,7 +215,8 @@ def post_developer(request, data: DeveloperIn):
     "developers/{developer_id}/",
     response={200:DeveloperOut, 400:ErrorSchema, 404:ErrorSchema},
     tags=["Developers"],
-    description="Put developer"
+    description="Put developer",
+    auth=ApiKeyAuth()
 )
 def put_developer_by_id(request, developer_id: int, data: DeveloperIn):
     dev = get_object_or_404(Developer, id=developer_id)
@@ -209,7 +230,8 @@ def put_developer_by_id(request, developer_id: int, data: DeveloperIn):
     "developers/{developer_id}/",
     response={204:None, 404:ErrorSchema},
     tags=["Developers"],
-    description="Delete developer"
+    description="Delete developer",
+    auth=ApiKeyAuth()
 )
 def delete_developer_by_id(request, developer_id: int):
     dev = get_object_or_404(Developer, id=developer_id)
@@ -258,7 +280,8 @@ def get_publisher_by_id(request, publisher_id: int):
     "publishers/",
     response={201:PublisherOut, 400:ErrorSchema},
     tags=["Publishers"],
-    description="Post publisher"
+    description="Post publisher",
+    auth=ApiKeyAuth()
 )
 def post_publisher(request, data: PublisherIn):
     pub = Publisher.objects.create(
@@ -271,7 +294,8 @@ def post_publisher(request, data: PublisherIn):
     "publishers/{publisher_id}/",
     response={200:PublisherOut, 400:ErrorSchema, 404:ErrorSchema},
     tags=["Publishers"],
-    description="Put publisher"
+    description="Put publisher",
+    auth=ApiKeyAuth()
 )
 def put_publisher_by_id(request, publisher_id: int, data: PublisherIn):
     pub = get_object_or_404(Publisher, id=publisher_id)
@@ -285,7 +309,8 @@ def put_publisher_by_id(request, publisher_id: int, data: PublisherIn):
     "publishers/{publisher_id}/",
     response={204:None, 404:ErrorSchema},
     tags=["Publishers"],
-    description="Delete publisher"
+    description="Delete publisher",
+    auth=ApiKeyAuth()
 )
 def delete_publisher_by_id(request, publisher_id: int):
     pub = get_object_or_404(Publisher, id=publisher_id)
@@ -334,7 +359,8 @@ def get_engines_by_id(request, engine_id: int):
     "engines/",
     response={201:EngineOut, 400:ErrorSchema},
     tags=["Engines"],
-    description="Post engine"
+    description="Post engine",
+    auth=ApiKeyAuth()
 )
 def post_engine(request, data: EngineIn):
     eng = Engine.objects.create(
@@ -347,7 +373,8 @@ def post_engine(request, data: EngineIn):
     "engines/{engine_id}/",
     response={200:EngineOut, 400:ErrorSchema, 404:ErrorSchema},
     tags=["Engines"],
-    description="Put engine"
+    description="Put engine",
+    auth=ApiKeyAuth()
 )
 def put_engine_by_id(request, engine_id: int, data: EngineIn):
     eng = get_object_or_404(Engine, id=engine_id)
@@ -361,7 +388,8 @@ def put_engine_by_id(request, engine_id: int, data: EngineIn):
     "engines/{engine_id}/",
     response={204:None, 404:ErrorSchema},
     tags=["Engines"],
-    description="Delete engine"
+    description="Delete engine",
+    auth=ApiKeyAuth()
 )
 def delete_engine_by_id(request, engine_id: int):
     eng = get_object_or_404(Engine, id=engine_id)
@@ -407,5 +435,3 @@ def list_all_categories(request):
 )
 def list_all_regions(request):
     return 200, Region.objects.all()
-
-

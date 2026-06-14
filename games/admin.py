@@ -1,8 +1,15 @@
 from django.contrib import admin
 from .models import (
     Game, Category, Developer, Publisher,
-    Platform, Engine, AgeRating, Region
+    Platform, Engine, AgeRating, Region, APIKey
 )
+
+@admin.register(APIKey)
+class APIKeyAdmin(admin.ModelAdmin):
+    list_display = ("id", "name", "key", "is_active", "expiration_date", "created_at")
+    list_filter = ("is_active", "expiration_date", "created_at")
+    search_fields = ("name", "key")
+    readonly_fields = ("key", "created_at")
 
 # =========================
 # INLINES (for better UX)

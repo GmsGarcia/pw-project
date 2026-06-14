@@ -1,0 +1,3319 @@
+[
+  {
+    "model": "games.developer",
+    "pk": 1,
+    "fields": {
+      "name": "Blizzard Entertainment"
+    }
+  },
+  {
+    "model": "games.developer",
+    "pk": 2,
+    "fields": {
+      "name": "CD Projekt Red"
+    }
+  },
+  {
+    "model": "games.developer",
+    "pk": 3,
+    "fields": {
+      "name": "Colossal Order"
+    }
+  },
+  {
+    "model": "games.developer",
+    "pk": 4,
+    "fields": {
+      "name": "ConcernedApe"
+    }
+  },
+  {
+    "model": "games.developer",
+    "pk": 5,
+    "fields": {
+      "name": "Eletronic Arts"
+    }
+  },
+  {
+    "model": "games.developer",
+    "pk": 6,
+    "fields": {
+      "name": "Epic Games"
+    }
+  },
+  {
+    "model": "games.developer",
+    "pk": 7,
+    "fields": {
+      "name": "FromSoftware"
+    }
+  },
+  {
+    "model": "games.developer",
+    "pk": 8,
+    "fields": {
+      "name": "Ghost Games"
+    }
+  },
+  {
+    "model": "games.developer",
+    "pk": 9,
+    "fields": {
+      "name": "Hello Games"
+    }
+  },
+  {
+    "model": "games.developer",
+    "pk": 10,
+    "fields": {
+      "name": "Innersloth"
+    }
+  },
+  {
+    "model": "games.developer",
+    "pk": 11,
+    "fields": {
+      "name": "Insomniac Games"
+    }
+  },
+  {
+    "model": "games.developer",
+    "pk": 12,
+    "fields": {
+      "name": "Kinetic Games"
+    }
+  },
+  {
+    "model": "games.developer",
+    "pk": 13,
+    "fields": {
+      "name": "Larian Studios"
+    }
+  },
+  {
+    "model": "games.developer",
+    "pk": 14,
+    "fields": {
+      "name": "Maxis"
+    }
+  },
+  {
+    "model": "games.developer",
+    "pk": 15,
+    "fields": {
+      "name": "Mojang Studios"
+    }
+  },
+  {
+    "model": "games.developer",
+    "pk": 16,
+    "fields": {
+      "name": "Playground Games"
+    }
+  },
+  {
+    "model": "games.developer",
+    "pk": 17,
+    "fields": {
+      "name": "Psyonix"
+    }
+  },
+  {
+    "model": "games.developer",
+    "pk": 18,
+    "fields": {
+      "name": "Re-Logic"
+    }
+  },
+  {
+    "model": "games.developer",
+    "pk": 19,
+    "fields": {
+      "name": "Red Barrels"
+    }
+  },
+  {
+    "model": "games.developer",
+    "pk": 20,
+    "fields": {
+      "name": "Respawn Entertainment"
+    }
+  },
+  {
+    "model": "games.developer",
+    "pk": 21,
+    "fields": {
+      "name": "Riot Games"
+    }
+  },
+  {
+    "model": "games.developer",
+    "pk": 22,
+    "fields": {
+      "name": "Roblox Corporation"
+    }
+  },
+  {
+    "model": "games.developer",
+    "pk": 23,
+    "fields": {
+      "name": "Rockstar Games"
+    }
+  },
+  {
+    "model": "games.developer",
+    "pk": 24,
+    "fields": {
+      "name": "Sucker Punch Productions"
+    }
+  },
+  {
+    "model": "games.developer",
+    "pk": 25,
+    "fields": {
+      "name": "Ubisoft"
+    }
+  },
+  {
+    "model": "games.developer",
+    "pk": 26,
+    "fields": {
+      "name": "Valve"
+    }
+  },
+  {
+    "model": "games.publisher",
+    "pk": 1,
+    "fields": {
+      "name": "Bandai Namco Entertainment"
+    }
+  },
+  {
+    "model": "games.publisher",
+    "pk": 2,
+    "fields": {
+      "name": "Blizzard Entertainment"
+    }
+  },
+  {
+    "model": "games.publisher",
+    "pk": 3,
+    "fields": {
+      "name": "CD Projekt"
+    }
+  },
+  {
+    "model": "games.publisher",
+    "pk": 4,
+    "fields": {
+      "name": "ConcernedApe"
+    }
+  },
+  {
+    "model": "games.publisher",
+    "pk": 5,
+    "fields": {
+      "name": "Eletronic Arts"
+    }
+  },
+  {
+    "model": "games.publisher",
+    "pk": 6,
+    "fields": {
+      "name": "Epic Games"
+    }
+  },
+  {
+    "model": "games.publisher",
+    "pk": 7,
+    "fields": {
+      "name": "Hello Games"
+    }
+  },
+  {
+    "model": "games.publisher",
+    "pk": 8,
+    "fields": {
+      "name": "Innersloth"
+    }
+  },
+  {
+    "model": "games.publisher",
+    "pk": 9,
+    "fields": {
+      "name": "Kinetic Games"
+    }
+  },
+  {
+    "model": "games.publisher",
+    "pk": 10,
+    "fields": {
+      "name": "Larian Studios"
+    }
+  },
+  {
+    "model": "games.publisher",
+    "pk": 11,
+    "fields": {
+      "name": "Mojang Studios"
+    }
+  },
+  {
+    "model": "games.publisher",
+    "pk": 12,
+    "fields": {
+      "name": "Paradox Interactive"
+    }
+  },
+  {
+    "model": "games.publisher",
+    "pk": 13,
+    "fields": {
+      "name": "Re-Logic"
+    }
+  },
+  {
+    "model": "games.publisher",
+    "pk": 14,
+    "fields": {
+      "name": "Red Barrels"
+    }
+  },
+  {
+    "model": "games.publisher",
+    "pk": 15,
+    "fields": {
+      "name": "Riot Games"
+    }
+  },
+  {
+    "model": "games.publisher",
+    "pk": 16,
+    "fields": {
+      "name": "Roblox Corporation"
+    }
+  },
+  {
+    "model": "games.publisher",
+    "pk": 17,
+    "fields": {
+      "name": "Rockstar Games"
+    }
+  },
+  {
+    "model": "games.publisher",
+    "pk": 18,
+    "fields": {
+      "name": "Sony Interactive Entertainment"
+    }
+  },
+  {
+    "model": "games.publisher",
+    "pk": 19,
+    "fields": {
+      "name": "Ubisoft"
+    }
+  },
+  {
+    "model": "games.publisher",
+    "pk": 20,
+    "fields": {
+      "name": "Valve"
+    }
+  },
+  {
+    "model": "games.publisher",
+    "pk": 21,
+    "fields": {
+      "name": "Xbox Game Studios"
+    }
+  },
+  {
+    "model": "games.engine",
+    "pk": 1,
+    "fields": {
+      "name": "AnvilNext 2.0"
+    }
+  },
+  {
+    "model": "games.engine",
+    "pk": 2,
+    "fields": {
+      "name": "Divinity 4.0"
+    }
+  },
+  {
+    "model": "games.engine",
+    "pk": 3,
+    "fields": {
+      "name": "Dunia 2"
+    }
+  },
+  {
+    "model": "games.engine",
+    "pk": 4,
+    "fields": {
+      "name": "ForzaTech"
+    }
+  },
+  {
+    "model": "games.engine",
+    "pk": 5,
+    "fields": {
+      "name": "Frostbite 3"
+    }
+  },
+  {
+    "model": "games.engine",
+    "pk": 6,
+    "fields": {
+      "name": "Frostbite 4"
+    }
+  },
+  {
+    "model": "games.engine",
+    "pk": 14,
+    "fields": {
+      "name": "Proprietary Engine"
+    }
+  },
+  {
+    "model": "games.engine",
+    "pk": 15,
+    "fields": {
+      "name": "Roblox Engine"
+    }
+  },
+  {
+    "model": "games.engine",
+    "pk": 16,
+    "fields": {
+      "name": "RAGE"
+    }
+  },
+  {
+    "model": "games.engine",
+    "pk": 17,
+    "fields": {
+      "name": "REDengine 4"
+    }
+  },
+  {
+    "model": "games.engine",
+    "pk": 18,
+    "fields": {
+      "name": "Source 2"
+    }
+  },
+  {
+    "model": "games.engine",
+    "pk": 19,
+    "fields": {
+      "name": "Source Engine"
+    }
+  },
+  {
+    "model": "games.engine",
+    "pk": 20,
+    "fields": {
+      "name": "Unity"
+    }
+  },
+  {
+    "model": "games.engine",
+    "pk": 21,
+    "fields": {
+      "name": "Unreal Engine 3"
+    }
+  },
+  {
+    "model": "games.engine",
+    "pk": 22,
+    "fields": {
+      "name": "Unreal Engine 4"
+    }
+  },
+  {
+    "model": "games.engine",
+    "pk": 23,
+    "fields": {
+      "name": "Unreal Engine 5"
+    }
+  },
+  {
+    "model": "games.category",
+    "pk": 1,
+    "fields": {
+      "name": "Action"
+    }
+  },
+  {
+    "model": "games.category",
+    "pk": 2,
+    "fields": {
+      "name": "Adventure"
+    }
+  },
+  {
+    "model": "games.category",
+    "pk": 3,
+    "fields": {
+      "name": "RPG"
+    }
+  },
+  {
+    "model": "games.category",
+    "pk": 4,
+    "fields": {
+      "name": "Strategy"
+    }
+  },
+  {
+    "model": "games.category",
+    "pk": 5,
+    "fields": {
+      "name": "Shooter"
+    }
+  },
+  {
+    "model": "games.category",
+    "pk": 6,
+    "fields": {
+      "name": "Simulation"
+    }
+  },
+  {
+    "model": "games.category",
+    "pk": 7,
+    "fields": {
+      "name": "Sports"
+    }
+  },
+  {
+    "model": "games.category",
+    "pk": 8,
+    "fields": {
+      "name": "Racing"
+    }
+  },
+  {
+    "model": "games.category",
+    "pk": 9,
+    "fields": {
+      "name": "Puzzle"
+    }
+  },
+  {
+    "model": "games.category",
+    "pk": 10,
+    "fields": {
+      "name": "Horror"
+    }
+  },
+  {
+    "model": "games.category",
+    "pk": 11,
+    "fields": {
+      "name": "Indie"
+    }
+  },
+  {
+    "model": "games.category",
+    "pk": 12,
+    "fields": {
+      "name": "Multiplayer"
+    }
+  },
+  {
+    "model": "games.category",
+    "pk": 13,
+    "fields": {
+      "name": "Open World"
+    }
+  },
+  {
+    "model": "games.category",
+    "pk": 14,
+    "fields": {
+      "name": "Survival"
+    }
+  },
+  {
+    "model": "games.platform",
+    "pk": 1,
+    "fields": {
+      "code": "PC",
+      "name": "PC"
+    }
+  },
+  {
+    "model": "games.platform",
+    "pk": 2,
+    "fields": {
+      "code": "PS5",
+      "name": "PlayStation 5"
+    }
+  },
+  {
+    "model": "games.platform",
+    "pk": 3,
+    "fields": {
+      "code": "PS4",
+      "name": "PlayStation 4"
+    }
+  },
+  {
+    "model": "games.platform",
+    "pk": 4,
+    "fields": {
+      "code": "XBXS",
+      "name": "Xbox Series X"
+    }
+  },
+  {
+    "model": "games.platform",
+    "pk": 5,
+    "fields": {
+      "code": "XB1",
+      "name": "Xbox One"
+    }
+  },
+  {
+    "model": "games.platform",
+    "pk": 6,
+    "fields": {
+      "code": "NSW",
+      "name": "Nintendo Switch"
+    }
+  },
+  {
+    "model": "games.platform",
+    "pk": 7,
+    "fields": {
+      "code": "AND",
+      "name": "Android"
+    }
+  },
+  {
+    "model": "games.platform",
+    "pk": 8,
+    "fields": {
+      "code": "IOS",
+      "name": "iOS"
+    }
+  },
+  {
+    "model": "games.platform",
+    "pk": 9,
+    "fields": {
+      "code": "WII",
+      "name": "Wii"
+    }
+  },
+  {
+    "model": "games.region",
+    "pk": 1,
+    "fields": {
+      "code": "EU",
+      "name": "Europe"
+    }
+  },
+  {
+    "model": "games.region",
+    "pk": 2,
+    "fields": {
+      "code": "NA",
+      "name": "North America"
+    }
+  },
+  {
+    "model": "games.region",
+    "pk": 3,
+    "fields": {
+      "code": "SA",
+      "name": "South America"
+    }
+  },
+  {
+    "model": "games.region",
+    "pk": 4,
+    "fields": {
+      "code": "JP",
+      "name": "Japan"
+    }
+  },
+  {
+    "model": "games.region",
+    "pk": 5,
+    "fields": {
+      "code": "KR",
+      "name": "South Korea"
+    }
+  },
+  {
+    "model": "games.region",
+    "pk": 6,
+    "fields": {
+      "code": "OC",
+      "name": "Oceania"
+    }
+  },
+  {
+    "model": "games.region",
+    "pk": 7,
+    "fields": {
+      "code": "WW",
+      "name": "Worldwide"
+    }
+  },
+  {
+    "model": "games.agerating",
+    "pk": 1,
+    "fields": {
+      "name": "PEGI 3"
+    }
+  },
+  {
+    "model": "games.agerating",
+    "pk": 2,
+    "fields": {
+      "name": "PEGI 7"
+    }
+  },
+  {
+    "model": "games.agerating",
+    "pk": 3,
+    "fields": {
+      "name": "PEGI 12"
+    }
+  },
+  {
+    "model": "games.agerating",
+    "pk": 4,
+    "fields": {
+      "name": "PEGI 16"
+    }
+  },
+  {
+    "model": "games.agerating",
+    "pk": 5,
+    "fields": {
+      "name": "PEGI 18"
+    }
+  },
+  {
+    "model": "games.game",
+    "pk": 1,
+    "fields": {
+      "name": "Cyberpunk 2077",
+      "release_date": "2020-12-10",
+      "developer": 2,
+      "publisher": 3,
+      "engine": 17,
+      "age_rating": 5,
+      "categories": [
+        1,
+        3
+      ],
+      "platforms": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "regions": [
+        7
+      ]
+    }
+  },
+  {
+    "model": "games.game",
+    "pk": 2,
+    "fields": {
+      "name": "Red Dead Redemption 2",
+      "release_date": "2018-10-26",
+      "developer": 23,
+      "publisher": 17,
+      "engine": 16,
+      "age_rating": 5,
+      "categories": [
+        1,
+        2
+      ],
+      "platforms": [
+        1,
+        2,
+        3,
+        5
+      ],
+      "regions": [
+        7
+      ]
+    }
+  },
+  {
+    "model": "games.game",
+    "pk": 3,
+    "fields": {
+      "name": "Grand Theft Auto V",
+      "release_date": "2013-09-17",
+      "developer": 23,
+      "publisher": 17,
+      "engine": 16,
+      "age_rating": 5,
+      "categories": [
+        1,
+        2
+      ],
+      "platforms": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "regions": [
+        7
+      ]
+    }
+  },
+  {
+    "model": "games.game",
+    "pk": 4,
+    "fields": {
+      "name": "Far Cry 6",
+      "release_date": "2021-10-07",
+      "developer": 25,
+      "publisher": 19,
+      "engine": 3,
+      "age_rating": 5,
+      "categories": [
+        1,
+        5
+      ],
+      "platforms": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "regions": [
+        7
+      ]
+    }
+  },
+  {
+    "model": "games.game",
+    "pk": 5,
+    "fields": {
+      "name": "Elden Ring",
+      "release_date": "2022-02-25",
+      "developer": 7,
+      "publisher": 1,
+      "engine": 14,
+      "age_rating": 5,
+      "categories": [
+        1,
+        3
+      ],
+      "platforms": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "regions": [
+        7
+      ]
+    }
+  },
+  {
+    "model": "games.game",
+    "pk": 6,
+    "fields": {
+      "name": "Ghost of Tsushima",
+      "release_date": "2020-07-17",
+      "developer": 24,
+      "publisher": 18,
+      "engine": 14,
+      "age_rating": 5,
+      "categories": [
+        1,
+        2
+      ],
+      "platforms": [
+        1,
+        2,
+        3
+      ],
+      "regions": [
+        7
+      ]
+    }
+  },
+  {
+    "model": "games.game",
+    "pk": 7,
+    "fields": {
+      "name": "Spider-Man (PS4)",
+      "release_date": "2018-09-07",
+      "developer": 11,
+      "publisher": 18,
+      "engine": 14,
+      "age_rating": 4,
+      "categories": [
+        1,
+        2
+      ],
+      "platforms": [
+        1,
+        2,
+        3
+      ],
+      "regions": [
+        7
+      ]
+    }
+  },
+  {
+    "model": "games.game",
+    "pk": 8,
+    "fields": {
+      "name": "Baldur's Gate 3",
+      "release_date": "2023-08-03",
+      "developer": 13,
+      "publisher": 10,
+      "engine": 2,
+      "age_rating": 5,
+      "categories": [
+        2,
+        3,
+        4
+      ],
+      "platforms": [
+        1,
+        2,
+        4
+      ],
+      "regions": [
+        7
+      ]
+    }
+  },
+  {
+    "model": "games.game",
+    "pk": 9,
+    "fields": {
+      "name": "Counter Strike 2",
+      "release_date": "2023-09-27",
+      "developer": 26,
+      "publisher": 20,
+      "engine": 18,
+      "age_rating": 1,
+      "categories": [
+        4,
+        5,
+        12
+      ],
+      "platforms": [
+        1
+      ],
+      "regions": [
+        7
+      ]
+    }
+  },
+  {
+    "model": "games.game",
+    "pk": 10,
+    "fields": {
+      "name": "Valorant",
+      "release_date": "2020-06-02",
+      "developer": 21,
+      "publisher": 15,
+      "engine": 22,
+      "age_rating": 4,
+      "categories": [
+        4,
+        5,
+        12
+      ],
+      "platforms": [
+        1
+      ],
+      "regions": [
+        7
+      ]
+    }
+  },
+  {
+    "model": "games.game",
+    "pk": 11,
+    "fields": {
+      "name": "Apex Legends",
+      "release_date": "2019-02-04",
+      "developer": 20,
+      "publisher": 5,
+      "engine": 19,
+      "age_rating": 4,
+      "categories": [
+        1,
+        5,
+        12
+      ],
+      "platforms": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "regions": [
+        7
+      ]
+    }
+  },
+  {
+    "model": "games.game",
+    "pk": 12,
+    "fields": {
+      "name": "Overwatch 2",
+      "release_date": "2022-10-04",
+      "developer": 1,
+      "publisher": 2,
+      "engine": 14,
+      "age_rating": 3,
+      "categories": [
+        5,
+        12
+      ],
+      "platforms": [
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "regions": [
+        7
+      ]
+    }
+  },
+  {
+    "model": "games.game",
+    "pk": 13,
+    "fields": {
+      "name": "Fortnite",
+      "release_date": "2017-09-26",
+      "developer": 6,
+      "publisher": 6,
+      "engine": 23,
+      "age_rating": 3,
+      "categories": [
+        1,
+        5,
+        12
+      ],
+      "platforms": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "regions": [
+        7
+      ]
+    }
+  },
+  {
+    "model": "games.game",
+    "pk": 14,
+    "fields": {
+      "name": "Rainbow Six Siege",
+      "release_date": "2015-12-01",
+      "developer": 25,
+      "publisher": 19,
+      "engine": 1,
+      "age_rating": 5,
+      "categories": [
+        4,
+        5,
+        12
+      ],
+      "platforms": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "regions": [
+        7
+      ]
+    }
+  },
+  {
+    "model": "games.game",
+    "pk": 15,
+    "fields": {
+      "name": "Forza Horizon 5",
+      "release_date": "2021-11-09",
+      "developer": 16,
+      "publisher": 21,
+      "engine": 4,
+      "age_rating": 1,
+      "categories": [
+        6,
+        8,
+        13
+      ],
+      "platforms": [
+        1,
+        4,
+        5
+      ],
+      "regions": [
+        7
+      ]
+    }
+  },
+  {
+    "model": "games.game",
+    "pk": 16,
+    "fields": {
+      "name": "Rocket League",
+      "release_date": "2015-07-07",
+      "developer": 17,
+      "publisher": 6,
+      "engine": 21,
+      "age_rating": 1,
+      "categories": [
+        7,
+        8,
+        12
+      ],
+      "platforms": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "regions": [
+        7
+      ]
+    }
+  },
+  {
+    "model": "games.game",
+    "pk": 17,
+    "fields": {
+      "name": "EA Sports FC 24",
+      "release_date": "2023-09-29",
+      "developer": 5,
+      "publisher": 5,
+      "engine": 6,
+      "age_rating": 1,
+      "categories": [
+        7
+      ],
+      "platforms": [
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "regions": [
+        7
+      ]
+    }
+  },
+  {
+    "model": "games.game",
+    "pk": 18,
+    "fields": {
+      "name": "Need for Speed Heat",
+      "release_date": "2019-11-08",
+      "developer": 8,
+      "publisher": 5,
+      "engine": 5,
+      "age_rating": 3,
+      "categories": [
+        8
+      ],
+      "platforms": [
+        1,
+        2,
+        3,
+        5
+      ],
+      "regions": [
+        7
+      ]
+    }
+  },
+  {
+    "model": "games.game",
+    "pk": 19,
+    "fields": {
+      "name": "Minecraft",
+      "release_date": "2011-11-18",
+      "developer": 15,
+      "publisher": 11,
+      "engine": 14,
+      "age_rating": 3,
+      "categories": [
+        2,
+        13,
+        14
+      ],
+      "platforms": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "regions": [
+        7
+      ]
+    }
+  },
+  {
+    "model": "games.game",
+    "pk": 20,
+    "fields": {
+      "name": "Terraria",
+      "release_date": "2011-05-16",
+      "developer": 18,
+      "publisher": 13,
+      "engine": 14,
+      "age_rating": 3,
+      "categories": [
+        2,
+        13,
+        14
+      ],
+      "platforms": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "regions": [
+        7
+      ]
+    }
+  },
+  {
+    "model": "games.game",
+    "pk": 21,
+    "fields": {
+      "name": "Stardew Valley",
+      "release_date": "2016-02-26",
+      "developer": 4,
+      "publisher": 4,
+      "engine": 14,
+      "age_rating": 2,
+      "categories": [
+        2,
+        6,
+        11
+      ],
+      "platforms": [
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        8
+      ],
+      "regions": [
+        7
+      ]
+    }
+  },
+  {
+    "model": "games.game",
+    "pk": 22,
+    "fields": {
+      "name": "Among Us",
+      "release_date": "2018-06-15",
+      "developer": 10,
+      "publisher": 8,
+      "engine": 20,
+      "age_rating": 2,
+      "categories": [
+        4,
+        9,
+        12
+      ],
+      "platforms": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "regions": [
+        7
+      ]
+    }
+  },
+  {
+    "model": "games.game",
+    "pk": 23,
+    "fields": {
+      "name": "Outlast",
+      "release_date": "2013-09-04",
+      "developer": 19,
+      "publisher": 14,
+      "engine": 21,
+      "age_rating": 5,
+      "categories": [
+        10,
+        14
+      ],
+      "platforms": [
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        8
+      ],
+      "regions": [
+        7
+      ]
+    }
+  },
+  {
+    "model": "games.game",
+    "pk": 24,
+    "fields": {
+      "name": "Phasmophobia",
+      "release_date": "2020-09-18",
+      "developer": 12,
+      "publisher": 9,
+      "engine": 20,
+      "age_rating": 3,
+      "categories": [
+        9,
+        10,
+        12
+      ],
+      "platforms": [
+        1,
+        2,
+        4
+      ],
+      "regions": [
+        7
+      ]
+    }
+  },
+  {
+    "model": "games.game",
+    "pk": 25,
+    "fields": {
+      "name": "Roblox",
+      "release_date": "2006-09-01",
+      "developer": 22,
+      "publisher": 16,
+      "engine": 15,
+      "age_rating": 2,
+      "categories": [
+        12
+      ],
+      "platforms": [
+        1,
+        4,
+        7,
+        8
+      ],
+      "regions": [
+        7
+      ]
+    }
+  },
+  {
+    "model": "games.game",
+    "pk": 26,
+    "fields": {
+      "name": "No Man's Sky",
+      "release_date": "2016-08-09",
+      "developer": 9,
+      "publisher": 7,
+      "engine": 14,
+      "age_rating": 2,
+      "categories": [
+        2,
+        6,
+        13,
+        14
+      ],
+      "platforms": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "regions": [
+        7
+      ]
+    }
+  },
+  {
+    "model": "games.game",
+    "pk": 28,
+    "fields": {
+      "name": "Cities: Skylines",
+      "release_date": "2015-03-10",
+      "developer": 3,
+      "publisher": 12,
+      "engine": 20,
+      "age_rating": 1,
+      "categories": [
+        6
+      ],
+      "platforms": [
+        1,
+        3,
+        5,
+        6
+      ],
+      "regions": [
+        7
+      ]
+    }
+  },
+  {
+    "model": "games.game",
+    "pk": 29,
+    "fields": {
+      "name": "The Sims 4",
+      "release_date": "2014-09-02",
+      "developer": 14,
+      "publisher": 5,
+      "engine": 14,
+      "age_rating": 1,
+      "categories": [
+        6
+      ],
+      "platforms": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "regions": [
+        7
+      ]
+    }
+  },
+  {
+    "model": "games.developer",
+    "pk": 27,
+    "fields": {
+      "name": "Bethesda Game Studios"
+    }
+  },
+  {
+    "model": "games.developer",
+    "pk": 28,
+    "fields": {
+      "name": "Naughty Dog"
+    }
+  },
+  {
+    "model": "games.developer",
+    "pk": 29,
+    "fields": {
+      "name": "Nintendo EPD"
+    }
+  },
+  {
+    "model": "games.developer",
+    "pk": 30,
+    "fields": {
+      "name": "BioWare"
+    }
+  },
+  {
+    "model": "games.developer",
+    "pk": 31,
+    "fields": {
+      "name": "id Software"
+    }
+  },
+  {
+    "model": "games.developer",
+    "pk": 32,
+    "fields": {
+      "name": "Capcom"
+    }
+  },
+  {
+    "model": "games.developer",
+    "pk": 33,
+    "fields": {
+      "name": "Square Enix"
+    }
+  },
+  {
+    "model": "games.developer",
+    "pk": 34,
+    "fields": {
+      "name": "Konami"
+    }
+  },
+  {
+    "model": "games.developer",
+    "pk": 35,
+    "fields": {
+      "name": "Sega"
+    }
+  },
+  {
+    "model": "games.developer",
+    "pk": 36,
+    "fields": {
+      "name": "Bungie"
+    }
+  },
+  {
+    "model": "games.publisher",
+    "pk": 22,
+    "fields": {
+      "name": "Bethesda Softworks"
+    }
+  },
+  {
+    "model": "games.publisher",
+    "pk": 23,
+    "fields": {
+      "name": "Nintendo"
+    }
+  },
+  {
+    "model": "games.publisher",
+    "pk": 24,
+    "fields": {
+      "name": "Take-Two Interactive"
+    }
+  },
+  {
+    "model": "games.publisher",
+    "pk": 25,
+    "fields": {
+      "name": "Activision Blizzard"
+    }
+  },
+  {
+    "model": "games.engine",
+    "pk": 24,
+    "fields": {
+      "name": "Creation Engine"
+    }
+  },
+  {
+    "model": "games.engine",
+    "pk": 25,
+    "fields": {
+      "name": "Godot"
+    }
+  },
+  {
+    "model": "games.engine",
+    "pk": 26,
+    "fields": {
+      "name": "CryEngine"
+    }
+  },
+  {
+    "model": "games.engine",
+    "pk": 27,
+    "fields": {
+      "name": "id Tech 7"
+    }
+  },
+  {
+    "model": "games.game",
+    "pk": 30,
+    "fields": {
+      "name": "The Witcher 3: Wild Hunt",
+      "release_date": "2015-05-19",
+      "developer": 2,
+      "publisher": 3,
+      "engine": 17,
+      "age_rating": 5,
+      "categories": [
+        1,
+        2,
+        3
+      ],
+      "platforms": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "regions": [
+        7
+      ]
+    }
+  },
+  {
+    "model": "games.game",
+    "pk": 31,
+    "fields": {
+      "name": "The Elder Scrolls V: Skyrim",
+      "release_date": "2011-11-11",
+      "developer": 27,
+      "publisher": 22,
+      "engine": 24,
+      "age_rating": 4,
+      "categories": [
+        1,
+        2,
+        3,
+        13
+      ],
+      "platforms": [
+        1,
+        2,
+        3,
+        5
+      ],
+      "regions": [
+        7
+      ]
+    }
+  },
+  {
+    "model": "games.game",
+    "pk": 32,
+    "fields": {
+      "name": "God of War",
+      "release_date": "2018-04-20",
+      "developer": 28,
+      "publisher": 18,
+      "engine": 14,
+      "age_rating": 5,
+      "categories": [
+        1,
+        2,
+        3
+      ],
+      "platforms": [
+        1,
+        2,
+        3
+      ],
+      "regions": [
+        7
+      ]
+    }
+  },
+  {
+    "model": "games.game",
+    "pk": 33,
+    "fields": {
+      "name": "Super Mario Odyssey",
+      "release_date": "2017-10-27",
+      "developer": 29,
+      "publisher": 23,
+      "engine": 14,
+      "age_rating": 1,
+      "categories": [
+        1,
+        2
+      ],
+      "platforms": [
+        6
+      ],
+      "regions": [
+        7
+      ]
+    }
+  },
+  {
+    "model": "games.game",
+    "pk": 34,
+    "fields": {
+      "name": "Mass Effect Legendary Edition",
+      "release_date": "2021-05-14",
+      "developer": 30,
+      "publisher": 5,
+      "engine": 14,
+      "age_rating": 5,
+      "categories": [
+        1,
+        2,
+        3
+      ],
+      "platforms": [
+        1,
+        2,
+        4
+      ],
+      "regions": [
+        7
+      ]
+    }
+  },
+  {
+    "model": "games.game",
+    "pk": 35,
+    "fields": {
+      "name": "Doom Eternal",
+      "release_date": "2020-03-20",
+      "developer": 31,
+      "publisher": 22,
+      "engine": 27,
+      "age_rating": 5,
+      "categories": [
+        1,
+        5
+      ],
+      "platforms": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "regions": [
+        7
+      ]
+    }
+  },
+  {
+    "model": "games.game",
+    "pk": 36,
+    "fields": {
+      "name": "Resident Evil Village",
+      "release_date": "2021-05-07",
+      "developer": 32,
+      "publisher": 1,
+      "engine": 14,
+      "age_rating": 5,
+      "categories": [
+        1,
+        10
+      ],
+      "platforms": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "regions": [
+        7
+      ]
+    }
+  },
+  {
+    "model": "games.game",
+    "pk": 37,
+    "fields": {
+      "name": "Final Fantasy VII Remake",
+      "release_date": "2020-04-10",
+      "developer": 33,
+      "publisher": 33,
+      "engine": 14,
+      "age_rating": 4,
+      "categories": [
+        1,
+        2,
+        3
+      ],
+      "platforms": [
+        1,
+        2,
+        3
+      ],
+      "regions": [
+        7
+      ]
+    }
+  },
+  {
+    "model": "games.game",
+    "pk": 38,
+    "fields": {
+      "name": "Metal Gear Solid V: The Phantom Pain",
+      "release_date": "2015-09-01",
+      "developer": 34,
+      "publisher": 19,
+      "engine": 14,
+      "age_rating": 5,
+      "categories": [
+        1,
+        2
+      ],
+      "platforms": [
+        1,
+        2,
+        3,
+        5
+      ],
+      "regions": [
+        7
+      ]
+    }
+  },
+  {
+    "model": "games.game",
+    "pk": 39,
+    "fields": {
+      "name": "Sonic Frontiers",
+      "release_date": "2022-11-08",
+      "developer": 35,
+      "publisher": 35,
+      "engine": 22,
+      "age_rating": 3,
+      "categories": [
+        1
+      ],
+      "platforms": [
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "regions": [
+        7
+      ]
+    }
+  },
+  {
+    "model": "games.game",
+    "pk": 40,
+    "fields": {
+      "name": "Destiny 2",
+      "release_date": "2017-09-06",
+      "developer": 36,
+      "publisher": 25,
+      "engine": 22,
+      "age_rating": 4,
+      "categories": [
+        1,
+        5,
+        12
+      ],
+      "platforms": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "regions": [
+        7
+      ]
+    }
+  },
+  {
+    "model": "games.game",
+    "pk": 41,
+    "fields": {
+      "name": "Halo Infinite",
+      "release_date": "2021-12-08",
+      "developer": 1,
+      "publisher": 21,
+      "engine": 14,
+      "age_rating": 4,
+      "categories": [
+        1,
+        5,
+        12
+      ],
+      "platforms": [
+        1,
+        4
+      ],
+      "regions": [
+        7
+      ]
+    }
+  },
+  {
+    "model": "games.game",
+    "pk": 42,
+    "fields": {
+      "name": "Assassin's Creed Valhalla",
+      "release_date": "2020-11-10",
+      "developer": 25,
+      "publisher": 19,
+      "engine": 1,
+      "age_rating": 5,
+      "categories": [
+        1,
+        2,
+        13
+      ],
+      "platforms": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "regions": [
+        7
+      ]
+    }
+  },
+  {
+    "model": "games.game",
+    "pk": 43,
+    "fields": {
+      "name": "League of Legends",
+      "release_date": "2009-10-27",
+      "developer": 21,
+      "publisher": 15,
+      "engine": 22,
+      "age_rating": 3,
+      "categories": [
+        4,
+        5,
+        12
+      ],
+      "platforms": [
+        1
+      ],
+      "regions": [
+        7
+      ]
+    }
+  },
+  {
+    "model": "games.game",
+    "pk": 44,
+    "fields": {
+      "name": "Genshin Impact",
+      "release_date": "2020-09-28",
+      "developer": 25,
+      "publisher": 25,
+      "engine": 22,
+      "age_rating": 3,
+      "categories": [
+        1,
+        2,
+        3,
+        12
+      ],
+      "platforms": [
+        1,
+        2,
+        7,
+        8
+      ],
+      "regions": [
+        7
+      ]
+    }
+  },
+  {
+    "model": "games.game",
+    "pk": 45,
+    "fields": {
+      "name": "The Legend of Zelda: Breath of the Wild",
+      "release_date": "2017-03-03",
+      "developer": 29,
+      "publisher": 23,
+      "engine": 14,
+      "age_rating": 3,
+      "categories": [
+        1,
+        2,
+        13
+      ],
+      "platforms": [
+        6
+      ],
+      "regions": [
+        7
+      ]
+    }
+  },
+  {
+    "model": "games.game",
+    "pk": 46,
+    "fields": {
+      "name": "Red Dead Redemption",
+      "release_date": "2010-05-18",
+      "developer": 23,
+      "publisher": 17,
+      "engine": 16,
+      "age_rating": 5,
+      "categories": [
+        1,
+        2
+      ],
+      "platforms": [
+        3,
+        5
+      ],
+      "regions": [
+        7
+      ]
+    }
+  },
+  {
+    "model": "games.game",
+    "pk": 47,
+    "fields": {
+      "name": "Horizon Zero Dawn",
+      "release_date": "2017-02-28",
+      "developer": 24,
+      "publisher": 18,
+      "engine": 14,
+      "age_rating": 4,
+      "categories": [
+        1,
+        2,
+        13
+      ],
+      "platforms": [
+        1,
+        2,
+        3
+      ],
+      "regions": [
+        7
+      ]
+    }
+  },
+  {
+    "model": "games.game",
+    "pk": 48,
+    "fields": {
+      "name": "Fallout 4",
+      "release_date": "2015-11-10",
+      "developer": 27,
+      "publisher": 22,
+      "engine": 24,
+      "age_rating": 5,
+      "categories": [
+        1,
+        2,
+        3,
+        13
+      ],
+      "platforms": [
+        1,
+        2,
+        3,
+        5
+      ],
+      "regions": [
+        7
+      ]
+    }
+  },
+  {
+    "model": "games.game",
+    "pk": 49,
+    "fields": {
+      "name": "Animal Crossing: New Horizons",
+      "release_date": "2020-03-20",
+      "developer": 29,
+      "publisher": 23,
+      "engine": 14,
+      "age_rating": 1,
+      "categories": [
+        6,
+        11
+      ],
+      "platforms": [
+        6
+      ],
+      "regions": [
+        7
+      ]
+    }
+  },
+  {
+    "model": "games.game",
+    "pk": 50,
+    "fields": {
+      "name": "Among Us",
+      "release_date": "2018-06-15",
+      "developer": 10,
+      "publisher": 8,
+      "engine": 20,
+      "age_rating": 2,
+      "categories": [
+        4,
+        9,
+        12
+      ],
+      "platforms": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "regions": [
+        7
+      ]
+    }
+  },
+  {
+    "model": "games.game",
+    "pk": 51,
+    "fields": {
+      "name": "Call of Duty: Modern Warfare II",
+      "release_date": "2022-10-28",
+      "developer": 1,
+      "publisher": 25,
+      "engine": 14,
+      "age_rating": 5,
+      "categories": [
+        1,
+        5
+      ],
+      "platforms": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "regions": [
+        7
+      ]
+    }
+  },
+  {
+    "model": "games.game",
+    "pk": 52,
+    "fields": {
+      "name": "FIFA 23",
+      "release_date": "2022-09-30",
+      "developer": 5,
+      "publisher": 5,
+      "engine": 6,
+      "age_rating": 1,
+      "categories": [
+        7
+      ],
+      "platforms": [
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "regions": [
+        7
+      ]
+    }
+  },
+  {
+    "model": "games.game",
+    "pk": 53,
+    "fields": {
+      "name": "Portal 2",
+      "release_date": "2011-04-19",
+      "developer": 26,
+      "publisher": 20,
+      "engine": 19,
+      "age_rating": 3,
+      "categories": [
+        2,
+        9
+      ],
+      "platforms": [
+        1,
+        2,
+        3,
+        5
+      ],
+      "regions": [
+        7
+      ]
+    }
+  },
+  {
+    "model": "games.game",
+    "pk": 54,
+    "fields": {
+      "name": "Half-Life: Alyx",
+      "release_date": "2020-03-23",
+      "developer": 26,
+      "publisher": 20,
+      "engine": 18,
+      "age_rating": 5,
+      "categories": [
+        1,
+        2,
+        5
+      ],
+      "platforms": [
+        1
+      ],
+      "regions": [
+        7
+      ]
+    }
+  },
+  {
+    "model": "games.game",
+    "pk": 55,
+    "fields": {
+      "name": "Death Stranding",
+      "release_date": "2019-11-08",
+      "developer": 33,
+      "publisher": 33,
+      "engine": 14,
+      "age_rating": 5,
+      "categories": [
+        1,
+        2
+      ],
+      "platforms": [
+        1,
+        2,
+        3
+      ],
+      "regions": [
+        7
+      ]
+    }
+  },
+  {
+    "model": "games.game",
+    "pk": 56,
+    "fields": {
+      "name": "Sekiro: Shadows Die Twice",
+      "release_date": "2019-03-22",
+      "developer": 7,
+      "publisher": 1,
+      "engine": 14,
+      "age_rating": 5,
+      "categories": [
+        1,
+        3
+      ],
+      "platforms": [
+        1,
+        2,
+        3,
+        5
+      ],
+      "regions": [
+        7
+      ]
+    }
+  },
+  {
+    "model": "games.game",
+    "pk": 57,
+    "fields": {
+      "name": "Cyberpunk 2077",
+      "release_date": "2020-12-10",
+      "developer": 2,
+      "publisher": 3,
+      "engine": 17,
+      "age_rating": 5,
+      "categories": [
+        1,
+        3
+      ],
+      "platforms": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "regions": [
+        7
+      ]
+    }
+  },
+  {
+    "model": "games.game",
+    "pk": 58,
+    "fields": {
+      "name": "Starfield",
+      "release_date": "2023-09-06",
+      "developer": 27,
+      "publisher": 22,
+      "engine": 24,
+      "age_rating": 4,
+      "categories": [
+        1,
+        2,
+        3,
+        13
+      ],
+      "platforms": [
+        1,
+        4
+      ],
+      "regions": [
+        7
+      ]
+    }
+  },
+  {
+    "model": "games.game",
+    "pk": 59,
+    "fields": {
+      "name": "Baldur's Gate 3",
+      "release_date": "2023-08-03",
+      "developer": 13,
+      "publisher": 10,
+      "engine": 2,
+      "age_rating": 5,
+      "categories": [
+        2,
+        3,
+        4
+      ],
+      "platforms": [
+        1,
+        2,
+        4
+      ],
+      "regions": [
+        7
+      ]
+    }
+  },
+  {
+    "model": "games.game",
+    "pk": 60,
+    "fields": {
+      "name": "Hades",
+      "release_date": "2020-09-17",
+      "developer": 13,
+      "publisher": 10,
+      "engine": 20,
+      "age_rating": 4,
+      "categories": [
+        1,
+        3,
+        11
+      ],
+      "platforms": [
+        1,
+        2,
+        6
+      ],
+      "regions": [
+        7
+      ]
+    }
+  },
+  {
+    "model": "games.game",
+    "pk": 61,
+    "fields": {
+      "name": "Celeste",
+      "release_date": "2018-01-25",
+      "developer": 4,
+      "publisher": 4,
+      "engine": 20,
+      "age_rating": 3,
+      "categories": [
+        1,
+        9,
+        11
+      ],
+      "platforms": [
+        1,
+        2,
+        3,
+        5,
+        6
+      ],
+      "regions": [
+        7
+      ]
+    }
+  },
+  {
+    "model": "games.game",
+    "pk": 62,
+    "fields": {
+      "name": "Hollow Knight",
+      "release_date": "2017-02-24",
+      "developer": 4,
+      "publisher": 4,
+      "engine": 20,
+      "age_rating": 3,
+      "categories": [
+        1,
+        2,
+        11
+      ],
+      "platforms": [
+        1,
+        2,
+        3,
+        5,
+        6
+      ],
+      "regions": [
+        7
+      ]
+    }
+  },
+  {
+    "model": "games.game",
+    "pk": 63,
+    "fields": {
+      "name": "Undertale",
+      "release_date": "2015-09-15",
+      "developer": 4,
+      "publisher": 4,
+      "engine": 20,
+      "age_rating": 3,
+      "categories": [
+        2,
+        3,
+        11
+      ],
+      "platforms": [
+        1,
+        2,
+        3,
+        5,
+        6
+      ],
+      "regions": [
+        7
+      ]
+    }
+  },
+  {
+    "model": "games.game",
+    "pk": 64,
+    "fields": {
+      "name": "The Last of Us Part II",
+      "release_date": "2020-06-19",
+      "developer": 28,
+      "publisher": 18,
+      "engine": 14,
+      "age_rating": 5,
+      "categories": [
+        1,
+        2
+      ],
+      "platforms": [
+        2,
+        3
+      ],
+      "regions": [
+        7
+      ]
+    }
+  },
+  {
+    "model": "games.game",
+    "pk": 65,
+    "fields": {
+      "name": "Ghost of Tsushima",
+      "release_date": "2020-07-17",
+      "developer": 24,
+      "publisher": 18,
+      "engine": 14,
+      "age_rating": 5,
+      "categories": [
+        1,
+        2
+      ],
+      "platforms": [
+        1,
+        2,
+        3
+      ],
+      "regions": [
+        7
+      ]
+    }
+  },
+  {
+    "model": "games.game",
+    "pk": 66,
+    "fields": {
+      "name": "Spider-Man 2",
+      "release_date": "2023-10-20",
+      "developer": 11,
+      "publisher": 18,
+      "engine": 14,
+      "age_rating": 4,
+      "categories": [
+        1,
+        2
+      ],
+      "platforms": [
+        2,
+        3
+      ],
+      "regions": [
+        7
+      ]
+    }
+  },
+  {
+    "model": "games.game",
+    "pk": 67,
+    "fields": {
+      "name": "Ratchet & Clank: Rift Apart",
+      "release_date": "2021-06-11",
+      "developer": 11,
+      "publisher": 18,
+      "engine": 14,
+      "age_rating": 3,
+      "categories": [
+        1
+      ],
+      "platforms": [
+        2
+      ],
+      "regions": [
+        7
+      ]
+    }
+  },
+  {
+    "model": "games.game",
+    "pk": 68,
+    "fields": {
+      "name": "Gran Turismo 7",
+      "release_date": "2022-03-04",
+      "developer": 35,
+      "publisher": 18,
+      "engine": 14,
+      "age_rating": 1,
+      "categories": [
+        8
+      ],
+      "platforms": [
+        2,
+        3
+      ],
+      "regions": [
+        7
+      ]
+    }
+  },
+  {
+    "model": "games.game",
+    "pk": 69,
+    "fields": {
+      "name": "Forza Motorsport",
+      "release_date": "2023-10-10",
+      "developer": 16,
+      "publisher": 21,
+      "engine": 4,
+      "age_rating": 1,
+      "categories": [
+        8
+      ],
+      "platforms": [
+        1,
+        4
+      ],
+      "regions": [
+        7
+      ]
+    }
+  },
+  {
+    "model": "games.game",
+    "pk": 70,
+    "fields": {
+      "name": "Street Fighter 6",
+      "release_date": "2023-06-02",
+      "developer": 32,
+      "publisher": 1,
+      "engine": 22,
+      "age_rating": 3,
+      "categories": [
+        1,
+        7
+      ],
+      "platforms": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "regions": [
+        7
+      ]
+    }
+  },
+  {
+    "model": "games.game",
+    "pk": 71,
+    "fields": {
+      "name": "Black Myth: Wukong",
+      "release_date": "2024-08-20",
+      "developer": 32,
+      "publisher": 1,
+      "engine": 23,
+      "age_rating": 5,
+      "categories": [
+        1,
+        2,
+        3
+      ],
+      "platforms": [
+        1,
+        2,
+        3
+      ],
+      "regions": [
+        7
+      ]
+    }
+  },
+  {
+    "model": "games.game",
+    "pk": 72,
+    "fields": {
+      "name": "Palworld",
+      "release_date": "2024-01-19",
+      "developer": 4,
+      "publisher": 4,
+      "engine": 22,
+      "age_rating": 3,
+      "categories": [
+        1,
+        6,
+        12,
+        14
+      ],
+      "platforms": [
+        1,
+        4
+      ],
+      "regions": [
+        7
+      ]
+    }
+  },
+  {
+    "model": "games.game",
+    "pk": 73,
+    "fields": {
+      "name": "Helldivers 2",
+      "release_date": "2024-02-08",
+      "developer": 25,
+      "publisher": 19,
+      "engine": 22,
+      "age_rating": 4,
+      "categories": [
+        1,
+        5,
+        12
+      ],
+      "platforms": [
+        1,
+        2,
+        3
+      ],
+      "regions": [
+        7
+      ]
+    }
+  },
+  {
+    "model": "games.game",
+    "pk": 74,
+    "fields": {
+      "name": "Manor Lords",
+      "release_date": "2024-04-26",
+      "developer": 3,
+      "publisher": 12,
+      "engine": 20,
+      "age_rating": 3,
+      "categories": [
+        4,
+        6
+      ],
+      "platforms": [
+        1
+      ],
+      "regions": [
+        7
+      ]
+    }
+  },
+  {
+    "model": "games.game",
+    "pk": 75,
+    "fields": {
+      "name": "Satisfactory",
+      "release_date": "2024-09-10",
+      "developer": 6,
+      "publisher": 6,
+      "engine": 22,
+      "age_rating": 3,
+      "categories": [
+        6,
+        14
+      ],
+      "platforms": [
+        1
+      ],
+      "regions": [
+        7
+      ]
+    }
+  },
+  {
+    "model": "games.game",
+    "pk": 76,
+    "fields": {
+      "name": "Dragon Age: The Veilguard",
+      "release_date": "2024-10-31",
+      "developer": 30,
+      "publisher": 5,
+      "engine": 14,
+      "age_rating": 5,
+      "categories": [
+        1,
+        2,
+        3
+      ],
+      "platforms": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "regions": [
+        7
+      ]
+    }
+  },
+  {
+    "model": "games.game",
+    "pk": 77,
+    "fields": {
+      "name": "Silent Hill 2 Remake",
+      "release_date": "2024-10-08",
+      "developer": 34,
+      "publisher": 19,
+      "engine": 22,
+      "age_rating": 5,
+      "categories": [
+        2,
+        10
+      ],
+      "platforms": [
+        1,
+        2,
+        3
+      ],
+      "regions": [
+        7
+      ]
+    }
+  },
+  {
+    "model": "games.game",
+    "pk": 78,
+    "fields": {
+      "name": "Astro Bot",
+      "release_date": "2024-09-06",
+      "developer": 11,
+      "publisher": 18,
+      "engine": 14,
+      "age_rating": 1,
+      "categories": [
+        1
+      ],
+      "platforms": [
+        2
+      ],
+      "regions": [
+        7
+      ]
+    }
+  },
+  {
+    "model": "games.game",
+    "pk": 79,
+    "fields": {
+      "name": "Metroid Prime 4: Beyond",
+      "release_date": "2025-01-01",
+      "developer": 29,
+      "publisher": 23,
+      "engine": 14,
+      "age_rating": 3,
+      "categories": [
+        1,
+        2
+      ],
+      "platforms": [
+        6
+      ],
+      "regions": [
+        7
+      ]
+    }
+  },
+  {
+    "model": "games.game",
+    "pk": 80,
+    "fields": {
+      "name": "Kingdom Come: Deliverance II",
+      "release_date": "2025-02-11",
+      "developer": 3,
+      "publisher": 12,
+      "engine": 20,
+      "age_rating": 5,
+      "categories": [
+        1,
+        2,
+        3
+      ],
+      "platforms": [
+        1,
+        2,
+        3
+      ],
+      "regions": [
+        7
+      ]
+    }
+  },
+  {
+    "model": "games.game",
+    "pk": 81,
+    "fields": {
+      "name": "Warhammer 40,000: Space Marine 2",
+      "release_date": "2024-09-09",
+      "developer": 32,
+      "publisher": 1,
+      "engine": 23,
+      "age_rating": 5,
+      "categories": [
+        1,
+        5
+      ],
+      "platforms": [
+        1,
+        2,
+        3
+      ],
+      "regions": [
+        7
+      ]
+    }
+  },
+  {
+    "model": "games.game",
+    "pk": 82,
+    "fields": {
+      "name": "Indiana Jones and the Great Circle",
+      "release_date": "2024-12-09",
+      "developer": 27,
+      "publisher": 22,
+      "engine": 23,
+      "age_rating": 4,
+      "categories": [
+        1,
+        2
+      ],
+      "platforms": [
+        1,
+        2,
+        4
+      ],
+      "regions": [
+        7
+      ]
+    }
+  },
+  {
+    "model": "games.game",
+    "pk": 83,
+    "fields": {
+      "name": "S.T.A.L.K.E.R. 2: Heart of Chornobyl",
+      "release_date": "2024-11-20",
+      "developer": 7,
+      "publisher": 12,
+      "engine": 14,
+      "age_rating": 5,
+      "categories": [
+        1,
+        10,
+        13
+      ],
+      "platforms": [
+        1,
+        4
+      ],
+      "regions": [
+        7
+      ]
+    }
+  },
+  {
+    "model": "games.game",
+    "pk": 84,
+    "fields": {
+      "name": "Avowed",
+      "release_date": "2025-02-18",
+      "developer": 27,
+      "publisher": 22,
+      "engine": 24,
+      "age_rating": 4,
+      "categories": [
+        1,
+        2,
+        3
+      ],
+      "platforms": [
+        1,
+        4
+      ],
+      "regions": [
+        7
+      ]
+    }
+  },
+  {
+    "model": "games.game",
+    "pk": 85,
+    "fields": {
+      "name": "Fable",
+      "release_date": "2025-02-25",
+      "developer": 16,
+      "publisher": 21,
+      "engine": 14,
+      "age_rating": 4,
+      "categories": [
+        1,
+        2,
+        13
+      ],
+      "platforms": [
+        1,
+        4
+      ],
+      "regions": [
+        7
+      ]
+    }
+  },
+  {
+    "model": "games.game",
+    "pk": 86,
+    "fields": {
+      "name": "Doom: The Dark Ages",
+      "release_date": "2025-05-15",
+      "developer": 31,
+      "publisher": 22,
+      "engine": 27,
+      "age_rating": 5,
+      "categories": [
+        1,
+        5
+      ],
+      "platforms": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "regions": [
+        7
+      ]
+    }
+  },
+  {
+    "model": "games.game",
+    "pk": 87,
+    "fields": {
+      "name": "GTA VI",
+      "release_date": "2025-09-01",
+      "developer": 23,
+      "publisher": 17,
+      "engine": 16,
+      "age_rating": 5,
+      "categories": [
+        1,
+        2,
+        13
+      ],
+      "platforms": [
+        2,
+        3,
+        4
+      ],
+      "regions": [
+        7
+      ]
+    }
+  },
+  {
+    "model": "games.game",
+    "pk": 88,
+    "fields": {
+      "name": "Monster Hunter Wilds",
+      "release_date": "2025-02-28",
+      "developer": 32,
+      "publisher": 1,
+      "engine": 14,
+      "age_rating": 4,
+      "categories": [
+        1,
+        3
+      ],
+      "platforms": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "regions": [
+        7
+      ]
+    }
+  },
+  {
+    "model": "games.game",
+    "pk": 89,
+    "fields": {
+      "name": "Assassin's Creed Shadows",
+      "release_date": "2024-11-15",
+      "developer": 25,
+      "publisher": 19,
+      "engine": 1,
+      "age_rating": 5,
+      "categories": [
+        1,
+        2
+      ],
+      "platforms": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "regions": [
+        7
+      ]
+    }
+  },
+  {
+    "model": "games.game",
+    "pk": 90,
+    "fields": {
+      "name": "Prince of Persia: The Lost Crown",
+      "release_date": "2024-01-18",
+      "developer": 25,
+      "publisher": 19,
+      "engine": 14,
+      "age_rating": 3,
+      "categories": [
+        1,
+        2
+      ],
+      "platforms": [
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "regions": [
+        7
+      ]
+    }
+  },
+  {
+    "model": "games.game",
+    "pk": 91,
+    "fields": {
+      "name": "Like a Dragon: Infinite Wealth",
+      "release_date": "2024-01-26",
+      "developer": 32,
+      "publisher": 1,
+      "engine": 14,
+      "age_rating": 5,
+      "categories": [
+        1,
+        3
+      ],
+      "platforms": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "regions": [
+        7
+      ]
+    }
+  },
+  {
+    "model": "games.game",
+    "pk": 92,
+    "fields": {
+      "name": "Tekken 8",
+      "release_date": "2024-01-26",
+      "developer": 32,
+      "publisher": 1,
+      "engine": 22,
+      "age_rating": 4,
+      "categories": [
+        1,
+        7
+      ],
+      "platforms": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "regions": [
+        7
+      ]
+    }
+  },
+  {
+    "model": "games.game",
+    "pk": 93,
+    "fields": {
+      "name": "Final Fantasy XVI",
+      "release_date": "2023-06-22",
+      "developer": 33,
+      "publisher": 33,
+      "engine": 14,
+      "age_rating": 5,
+      "categories": [
+        1,
+        3
+      ],
+      "platforms": [
+        2,
+        3
+      ],
+      "regions": [
+        7
+      ]
+    }
+  },
+  {
+    "model": "games.game",
+    "pk": 94,
+    "fields": {
+      "name": "Dragon's Dogma 2",
+      "release_date": "2024-03-22",
+      "developer": 33,
+      "publisher": 33,
+      "engine": 14,
+      "age_rating": 4,
+      "categories": [
+        1,
+        2,
+        3
+      ],
+      "platforms": [
+        1,
+        2,
+        3
+      ],
+      "regions": [
+        7
+      ]
+    }
+  },
+  {
+    "model": "games.game",
+    "pk": 95,
+    "fields": {
+      "name": "Persona 3 Reload",
+      "release_date": "2024-02-02",
+      "developer": 33,
+      "publisher": 33,
+      "engine": 14,
+      "age_rating": 4,
+      "categories": [
+        3
+      ],
+      "platforms": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "regions": [
+        7
+      ]
+    }
+  },
+  {
+    "model": "games.game",
+    "pk": 96,
+    "fields": {
+      "name": "Alan Wake 2",
+      "release_date": "2023-10-27",
+      "developer": 33,
+      "publisher": 33,
+      "engine": 14,
+      "age_rating": 5,
+      "categories": [
+        1,
+        2,
+        10
+      ],
+      "platforms": [
+        1,
+        2,
+        3
+      ],
+      "regions": [
+        7
+      ]
+    }
+  },
+  {
+    "model": "games.game",
+    "pk": 97,
+    "fields": {
+      "name": "Control",
+      "release_date": "2019-08-27",
+      "developer": 33,
+      "publisher": 33,
+      "engine": 14,
+      "age_rating": 4,
+      "categories": [
+        1,
+        2
+      ],
+      "platforms": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "regions": [
+        7
+      ]
+    }
+  },
+  {
+    "model": "games.game",
+    "pk": 98,
+    "fields": {
+      "name": "Stray",
+      "release_date": "2022-07-19",
+      "developer": 4,
+      "publisher": 4,
+      "engine": 20,
+      "age_rating": 3,
+      "categories": [
+        2,
+        11
+      ],
+      "platforms": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "regions": [
+        7
+      ]
+    }
+  },
+  {
+    "model": "games.game",
+    "pk": 99,
+    "fields": {
+      "name": "It Takes Two",
+      "release_date": "2021-03-26",
+      "developer": 25,
+      "publisher": 19,
+      "engine": 14,
+      "age_rating": 3,
+      "categories": [
+        2,
+        12
+      ],
+      "platforms": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "regions": [
+        7
+      ]
+    }
+  },
+  {
+    "model": "games.game",
+    "pk": 100,
+    "fields": {
+      "name": "A Way Out",
+      "release_date": "2018-03-23",
+      "developer": 25,
+      "publisher": 19,
+      "engine": 14,
+      "age_rating": 4,
+      "categories": [
+        1,
+        2,
+        12
+      ],
+      "platforms": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "regions": [
+        7
+      ]
+    }
+  }
+]

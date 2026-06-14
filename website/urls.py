@@ -18,11 +18,12 @@ from django.contrib import admin
 from django.urls import path, include
 from django.conf import settings
 from django.conf.urls.static import static
+from games.api import api as games_api
 
 urlpatterns = [
     path('admin/', admin.site.urls),
-    path("", include("portfolio.urls"))
-
+    path("", include("portfolio.urls")),
+    path('api/', games_api.urls),
 ]
 
 if settings.DEBUG:

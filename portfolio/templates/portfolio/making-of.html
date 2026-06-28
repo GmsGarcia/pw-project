@@ -3,31 +3,74 @@
 {% block content %}
 
 <pre class="misc">
-  <span class="cyan">making of - integração com api externa</span> 
-  O objetivo desta funcionalidade era consumir uma api REST
-  desenvolvida pelo meu colega (Maximo Nunes), realizando todas as
-  operações CRUD  (listar, ver, criar, atualizar e apagar)
-  diretamente a partir do meu projeto Django.
 
-  a maior dificuldade inicial foi a conexão com o servidor
-  do colega. como o domínio usa https com certificado não
-  validado pela universidade, o requests retornava o erro:
-  sslcertverificationerror.
+<span class="cyan">MAKING OF - INTEGRAÇÃO COM API EXTERNA</span>
 
-  <span class="cyan">making of - desenvolvimento da minha API</span> 
-  Esta API foi desenvolvida como parte do projeto de portfolio
-  com o objetivo de gerir informação sobre Jogos,
-  Estúdios de Desenvolvimento (Desenvolvedoras)
-  e Distribuidoras. Utilizei Django Ninja, uma framework moderna
-  e leve para criar APIs com alta performance e documentação
-  automática (Swagger/OpenAPI).
+O objetivo desta funcionalidade foi consumir uma API REST
+desenvolvida pelo meu colega (Máximo Nunes), permitindo realizar
+operações CRUD completas diretamente a partir do meu projeto Django.
 
-  Objetivos Principais:
-  - CRUD completo para Jogos, Desenvolvedoras e Distribuidoras
-  - Relacionamentos entre modelos
-  - Autenticação via API Key (X-API-Key)
-  - Documentação interativa com Swagger
-  - Suporte a filtros, paginação e ordenação
+As operações implementadas incluem:
+- Listar dados
+- Visualizar detalhes
+- Criar novos registos
+- Atualizar informação
+- Apagar registos
+
+A integração foi feita através da biblioteca requests,
+consumindo endpoints REST com autenticação por API Key.
+
+<span class="cyan">DIFICULDADES ENCONTRADAS</span>
+
+A principal dificuldade inicial foi a ligação ao servidor da API.
+Como o domínio utilizava HTTPS com certificado não validado pela
+universidade, foram encontrados erros do tipo:
+
+SSL CERT VERIFICATION ERROR
+
+A solução passou por configurar corretamente o ambiente
+de desenvolvimento e ajustar a forma de requisição para
+permitir comunicação segura.
+
+------------------------------------------------------------
+
+<span class="cyan">MAKING OF - DESENVOLVIMENTO DA MINHA API</span>
+
+A API foi desenvolvida no contexto do projeto de portfólio com
+o objetivo de gerir informação sobre Jogos, Estúdios de
+Desenvolvimento e Distribuidoras.
+
+Foi utilizada a framework Django Ninja, que permite criar
+APIs modernas, rápidas e com documentação automática baseada
+em Swagger/OpenAPI.
+
+<span class="cyan">OBJETIVOS PRINCIPAIS</span>
+
+- Implementação de CRUD completo (Create, Read, Update, Delete)
+  para Jogos, Desenvolvedoras e Distribuidoras
+- Definição de relacionamentos entre modelos (ForeignKey)
+- Implementação de autenticação via API Key (X-API-Key)
+- Geração automática de documentação com Swagger UI
+- Suporte a filtros, paginação e ordenação de resultados
+
+<span class="cyan">ARQUITETURA E DECISÕES TÉCNICAS</span>
+
+A API foi estruturada de forma modular, separando:
+- models (estrutura de dados)
+- schemas (validação de dados)
+- routers (endpoints)
+
+Esta separação facilita manutenção, escalabilidade e
+leitura do código.
+
+<span class="cyan">CONCLUSÃO</span>
+
+Este desenvolvimento permitiu aprofundar conhecimentos em APIs REST,
+integração entre sistemas Django e consumo de serviços externos.
+
+Também foi essencial para compreender melhor autenticação, segurança
+e comunicação entre aplicações distribuídas.
 
 </pre>
+
 {% endblock %}

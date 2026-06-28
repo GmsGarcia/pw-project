@@ -5,6 +5,8 @@ urlpatterns = [
     path('', views.index_view, name='index'),
     path('projects/', views.projetos_view, name='projects'),
     path('projects/<str:code>/', views.projeto_detail_view, name='project_detail'),
+
+    path('about/', views.about_view, name='about'),
     path('making-of/', views.making_of_view, name='making_of'),
 
     path('skills/', views.skills_view, name='skills'),

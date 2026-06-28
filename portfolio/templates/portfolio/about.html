@@ -1,0 +1,78 @@
+{% extends 'layout.html' %}
+{% load static %}
+{% block title %}Sobre a Aplicação{% endblock %} 
+{% block content %}
+
+<div class="container" style="width: 90%">
+  <h1 class="cyan">Sobre a Aplicação</h1>
+
+  <pre>
+Esta aplicação foi desenvolvida no âmbito da
+unidade curricular de Programação Web utilizando
+o framework Django.
+  </pre>
+
+  <h2 class="cyan">Arquitetura MVT</h2>
+
+  <pre>
+O Django utiliza a arquitetura Model-View-Template
+(MVT), separando os dados, a lógica da aplicação
+e a interface.
+
+- Model: representa os dados.
+- View: contém a lógica da aplicação.
+- Template: apresenta a informação ao utilizador.</pre>
+
+  <h2 class="cyan">Modelação</h2>
+
+  <img
+    src="https://res.cloudinary.com/pw-project/image/upload/v1782682025/der_rl5hbs.png"
+    alt="DER"
+  />
+
+  <pre>
+
+O modelo de dados foi implementado através do
+ORM do Django, utilizando vários modelos e
+relações entre eles.
+  </pre>
+
+  <h2 class="cyan">Tecnologias Utilizadas</h2>
+
+  <pre>
+- Django
+- Python
+- HTML
+- CSS
+- Git
+- GitHub
+- Neon PostgreSQL
+- Cloudinary
+  </pre>
+
+  <h2 class="cyan">Arquitetura da Aplicação</h2>
+
+  <pre>
+A aplicação utiliza PostgreSQL através do
+Neon como base de dados, Cloudinary para
+armazenamento de imagens e GitHub Actions
+para CI/CD.
+  </pre>
+
+  <h2 class="cyan">Repositório GitHub</h2>
+
+  <a href="https://github.com/pw-2425-alunos/guilhermegarcia-22409129" target="_blank">
+    Ver Repositório
+  </a>
+
+  <h2 class="cyan">Making Of</h2>
+
+  <pre>
+Todo o processo de desenvolvimento encontra-se
+documentado na página Making Of.
+  </pre>
+</div>
+
+{% endblock %}
+
+

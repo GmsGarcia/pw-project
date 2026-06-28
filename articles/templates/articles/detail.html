@@ -1,0 +1,32 @@
+{% extends "layout.html" %}
+
+{% block content %}
+
+<h1>{{ article.title }}</h1>
+
+<img src="{{ article.image.url }}" width="300">
+
+<p>{{ article.text }}</p>
+
+<p>Likes: {{ article.total_likes }}</p>
+
+<a href="{% url 'like_article' article.id %}">Like</a>
+
+<pre>
+
++---------------------------------------------------------+</pre>
+
+<h3>Comentarios:</h3>
+{% for comment in comments %}
+<p><b>{{ comment.user }}</b>: {{ comment.text }}</p>
+{% endfor %}
+
+{% if user.is_authenticated %}
+<form method="POST" action="{% url 'add_comment' article.id %}">
+  {% csrf_token %}
+  <input type="text" name="text">
+  <button type="submit">Comentar</button>
+</form>
+{% endif %}
+
+{% endblock %}

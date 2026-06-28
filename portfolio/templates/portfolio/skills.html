@@ -1,0 +1,15 @@
+{% extends 'portfolio/layout.html' %}
+
+{% block content %}
+
+{% load renderer %}
+<pre class="skill">
++- <span class="cyan">skills</span> -------------------------------------------------------+
+{% for skill in skills %}
+  - {{ skill.name }}{% endfor %}
+
++----------------------------------------------------------------+
+
+</pre>
+
+{% endblock %}

@@ -26,13 +26,21 @@
 |                                                                     |
 +---------------------------------------------------------------------+</pre>
 {% endif %}
-    <pre id="nav">
+{% if user.is_authenticated %}
+  <pre id="auth">
 
-+- <span class="cyan">navigation</span> --------------------------------------------------------+
-|   <span class="yellow">,___,</span>                                                             |
-|   <span class="yellow">[O.o]</span>   <a href="{% url 'index' %}">[home]</a>  <a href="{% url 'projects' %}">[projects]</a>  <a href="/api/docs">[my api]</a>  <a href="{% url 'tasca_list' %}">[external api]</a>  <a href="{% url 'making_of' %}">[making-of]</a> |
-|   <span class="yellow">/)_)</span>                                                              |
-+---<span class="yellow">"</span>--<span class="yellow">"</span>--------------------------------------------------------------+
+    Welcome {{ user.username }} - <a href="{% url 'logout' %}">Logout</a></pre>
+{% else %}
+  <pre id="auth">
+
+  <a href="{% url 'login' %}">Login</a> - <a href="{% url 'register' %}">Registo</a></pre>
+{% endif %}
+    <pre id="nav">+- <span class="cyan">navigation</span> --------------------------------------------------------+
+|                                                                     |
+|  <span class="yellow">,___,    </span> <a href="{% url 'index' %}">[home]</a>  <a href="{% url 'projects' %}">[projects]</a>  <a href="{% url 'techs' %}">[techs]</a>  <a href="{% url 'skills' %}">[skills]</a>  <a href="{% url 'courses' %}">[courses]</a>  <a href="{% url 'ucs' %}">[uc's]</a> |
+|  <span class="yellow">[O.o]</span>            <a href="{% url 'article_list' %}">[articles]</a>  <a href="/api/docs">[my api]</a>  <a href="{% url 'tasca_list' %}">[external api]</a>  <a href="{% url 'making_of' %}">[making-of]</a> |
+|  <span class="yellow">/)_)</span>                                                               |
++--<span class="yellow">"</span>--<span class="yellow">"</span>---------------------------------------------------------------+
     </pre>
   </header>
 

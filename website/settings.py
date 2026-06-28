@@ -55,6 +55,8 @@ INSTALLED_APPS = [
     'django.contrib.staticfiles',
     'portfolio',
     'games',
+    'accounts',
+    'articles',
     'cloudinary',
     'cloudinary_storage'
 ]

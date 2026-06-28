@@ -1,0 +1,15 @@
+{% extends 'portfolio/layout.html' %}
+
+{% block content %}
+
+{% load renderer %}
+<pre class="tech">
++- <span class="cyan">techs</span> --------------------------------------------------------+
+{% for tech in techs %}
+  - {{ tech.name }}{% endfor %}
+
++----------------------------------------------------------------+
+
+</pre>
+
+{% endblock %}

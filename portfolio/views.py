@@ -1,6 +1,6 @@
 import requests
 from django.shortcuts import render, get_object_or_404, redirect
-from .models import Project
+from .models import Project, Technology, Skill, Degree, CurriculumUnit
 from django.contrib import messages
 
 API_BASE_URL = "https://maximonunes-a22408741.pw.deisi.ulusofona.pt/tascas/api"  
@@ -34,7 +34,25 @@ def socials_view(request):
 def making_of_view(request):
     return render(request, 'portfolio/making-of.html')
 
+def techs_view(request):
+    return render(request, 'portfolio/techs.html', {
+        'techs': Technology.objects.all()
+    })
 
+def skills_view(request):
+    return render(request, 'portfolio/skills.html', {
+        'skills': Skill.objects.all()
+    })
+
+def courses_view(request):
+    return render(request, 'portfolio/courses.html', {
+        'courses': Degree.objects.all()
+    })
+
+def ucs_view(request):
+    return render(request, 'portfolio/ucs.html', {
+        'ucs': CurriculumUnit.objects.all()
+    })
 
 # --- external api
 def tasca_list(request):

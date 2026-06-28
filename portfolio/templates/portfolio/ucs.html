@@ -1,0 +1,15 @@
+{% extends 'portfolio/layout.html' %}
+
+{% block content %}
+
+{% load renderer %}
+<pre class="uc">
++- <span class="cyan">ucs</span> -----------------------------------------------------------+
+{% for uc in ucs %}
+  - {{ uc.name }}{% endfor %}
+
++----------------------------------------------------------------+
+
+</pre>
+
+{% endblock %}

@@ -1,0 +1,21 @@
+{% extends "layout.html" %}
+
+{% block content %}
+
+<h1>Artigos</h1>
+{% for article in articles %}
+<pre>
++----------------------------------------------------------------+
+  <a href="{% url 'article_detail' article.id %}">{{ article.title }}</a> - {{ article.created_at }}
+</pre>
+{% endfor %}
+<pre>+----------------------------------------------------------------+</pre>
+
+
+<pre>
+
+<a href="{% url 'article_create' %}">+ CRIAR ARTIGO</a>
+
+</pre>
+
+{% endblock %}
